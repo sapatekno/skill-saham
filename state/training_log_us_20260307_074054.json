@@ -1,0 +1,136 @@
+{
+  "scope": "us",
+  "run_at": "2026-03-07T07:40:54.005424+00:00",
+  "sample_symbols": [
+    "META",
+    "NVDA",
+    "GOOGL",
+    "JPM",
+    "AAPL"
+  ],
+  "scope_points_delta": -1,
+  "score_after": -1,
+  "params_after": {
+    "sma_fast": 18,
+    "sma_slow": 50,
+    "rsi_buy": 33.0,
+    "rsi_sell": 62.0
+  },
+  "results": [
+    {
+      "symbol": "META",
+      "status": "FAIL",
+      "accuracy": 0.5484,
+      "tests": 31,
+      "params_before": {
+        "sma_fast": 20,
+        "sma_slow": 50,
+        "rsi_buy": 35.0,
+        "rsi_sell": 68.0
+      },
+      "params_after": {
+        "sma_fast": 18,
+        "sma_slow": 54,
+        "rsi_buy": 37.0,
+        "rsi_sell": 66.0
+      },
+      "price_sources_ok": [
+        "yahoo_chart",
+        "yahoo_spark",
+        "stooq"
+      ]
+    },
+    {
+      "symbol": "NVDA",
+      "status": "FAIL",
+      "accuracy": 0.5278,
+      "tests": 36,
+      "params_before": {
+        "sma_fast": 18,
+        "sma_slow": 54,
+        "rsi_buy": 37.0,
+        "rsi_sell": 66.0
+      },
+      "params_after": {
+        "sma_fast": 20,
+        "sma_slow": 54,
+        "rsi_buy": 35.0,
+        "rsi_sell": 64.0
+      },
+      "price_sources_ok": [
+        "yahoo_chart",
+        "yahoo_spark",
+        "stooq"
+      ]
+    },
+    {
+      "symbol": "GOOGL",
+      "status": "PASS",
+      "accuracy": 0.7692,
+      "tests": 13,
+      "params_before": {
+        "sma_fast": 20,
+        "sma_slow": 54,
+        "rsi_buy": 35.0,
+        "rsi_sell": 64.0
+      },
+      "params_after": {
+        "sma_fast": 18,
+        "sma_slow": 50,
+        "rsi_buy": 33.0,
+        "rsi_sell": 62.0
+      },
+      "price_sources_ok": [
+        "yahoo_chart",
+        "yahoo_spark",
+        "stooq"
+      ]
+    },
+    {
+      "symbol": "JPM",
+      "status": "PASS",
+      "accuracy": 0.75,
+      "tests": 32,
+      "params_before": {
+        "sma_fast": 18,
+        "sma_slow": 50,
+        "rsi_buy": 33.0,
+        "rsi_sell": 62.0
+      },
+      "params_after": {
+        "sma_fast": 18,
+        "sma_slow": 50,
+        "rsi_buy": 33.0,
+        "rsi_sell": 62.0
+      },
+      "price_sources_ok": [
+        "yahoo_chart",
+        "yahoo_spark",
+        "stooq"
+      ]
+    },
+    {
+      "symbol": "AAPL",
+      "status": "FAIL",
+      "accuracy": 0.4737,
+      "tests": 19,
+      "params_before": {
+        "sma_fast": 18,
+        "sma_slow": 50,
+        "rsi_buy": 33.0,
+        "rsi_sell": 62.0
+      },
+      "params_after": {
+        "sma_fast": 18,
+        "sma_slow": 50,
+        "rsi_buy": 33.0,
+        "rsi_sell": 62.0
+      },
+      "price_sources_ok": [
+        "yahoo_chart",
+        "yahoo_spark",
+        "stooq"
+      ]
+    }
+  ]
+}

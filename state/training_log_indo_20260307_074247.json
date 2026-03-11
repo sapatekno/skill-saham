@@ -1,0 +1,136 @@
+{
+  "scope": "indo",
+  "run_at": "2026-03-07T07:42:47.618997+00:00",
+  "sample_symbols": [
+    "INDF",
+    "ANTM",
+    "PGAS",
+    "ASII",
+    "BMRI"
+  ],
+  "scope_points_delta": 1,
+  "score_after": 1,
+  "params_after": {
+    "sma_fast": 12,
+    "sma_slow": 42,
+    "rsi_buy": 39.0,
+    "rsi_sell": 66.0
+  },
+  "results": [
+    {
+      "symbol": "INDF",
+      "status": "PASS",
+      "accuracy": 0.7333,
+      "tests": 30,
+      "params_before": {
+        "sma_fast": 20,
+        "sma_slow": 50,
+        "rsi_buy": 35.0,
+        "rsi_sell": 68.0
+      },
+      "params_after": {
+        "sma_fast": 20,
+        "sma_slow": 50,
+        "rsi_buy": 35.0,
+        "rsi_sell": 68.0
+      },
+      "price_sources_ok": [
+        "yahoo_chart",
+        "yahoo_chart_alt",
+        "yahoo_spark"
+      ]
+    },
+    {
+      "symbol": "ANTM",
+      "status": "FAIL",
+      "accuracy": 0.4333,
+      "tests": 30,
+      "params_before": {
+        "sma_fast": 20,
+        "sma_slow": 50,
+        "rsi_buy": 35.0,
+        "rsi_sell": 68.0
+      },
+      "params_after": {
+        "sma_fast": 18,
+        "sma_slow": 46,
+        "rsi_buy": 37.0,
+        "rsi_sell": 70.0
+      },
+      "price_sources_ok": [
+        "yahoo_chart",
+        "yahoo_chart_alt",
+        "yahoo_spark"
+      ]
+    },
+    {
+      "symbol": "PGAS",
+      "status": "PASS",
+      "accuracy": 0.7742,
+      "tests": 31,
+      "params_before": {
+        "sma_fast": 18,
+        "sma_slow": 46,
+        "rsi_buy": 37.0,
+        "rsi_sell": 70.0
+      },
+      "params_after": {
+        "sma_fast": 16,
+        "sma_slow": 50,
+        "rsi_buy": 39.0,
+        "rsi_sell": 70.0
+      },
+      "price_sources_ok": [
+        "yahoo_chart",
+        "yahoo_chart_alt",
+        "yahoo_spark"
+      ]
+    },
+    {
+      "symbol": "ASII",
+      "status": "PASS",
+      "accuracy": 0.8519,
+      "tests": 27,
+      "params_before": {
+        "sma_fast": 16,
+        "sma_slow": 50,
+        "rsi_buy": 39.0,
+        "rsi_sell": 70.0
+      },
+      "params_after": {
+        "sma_fast": 14,
+        "sma_slow": 46,
+        "rsi_buy": 37.0,
+        "rsi_sell": 68.0
+      },
+      "price_sources_ok": [
+        "yahoo_chart",
+        "yahoo_chart_alt",
+        "yahoo_spark"
+      ]
+    },
+    {
+      "symbol": "BMRI",
+      "status": "FAIL",
+      "accuracy": 0.52,
+      "tests": 25,
+      "params_before": {
+        "sma_fast": 14,
+        "sma_slow": 46,
+        "rsi_buy": 37.0,
+        "rsi_sell": 68.0
+      },
+      "params_after": {
+        "sma_fast": 12,
+        "sma_slow": 42,
+        "rsi_buy": 39.0,
+        "rsi_sell": 66.0
+      },
+      "price_sources_ok": [
+        "yahoo_chart",
+        "yahoo_chart_alt",
+        "yahoo_spark"
+      ]
+    }
+  ]
+}

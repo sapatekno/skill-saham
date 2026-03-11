@@ -1,0 +1,138 @@
+{
+  "scope": "kripto",
+  "run_at": "2026-03-07T07:44:33.200800+00:00",
+  "sample_symbols": [
+    "XRPUSDT",
+    "LINKUSDT",
+    "SOLUSDT",
+    "ADAUSDT",
+    "ETHUSDT"
+  ],
+  "scope_points_delta": 5,
+  "score_after": 5,
+  "params_after": {
+    "sma_fast": 20,
+    "sma_slow": 58,
+    "rsi_buy": 31.0,
+    "rsi_sell": 60.0
+  },
+  "results": [
+    {
+      "symbol": "XRPUSDT",
+      "status": "PASS",
+      "accuracy": 0.6462,
+      "tests": 65,
+      "params_before": {
+        "sma_fast": 20,
+        "sma_slow": 50,
+        "rsi_buy": 35.0,
+        "rsi_sell": 68.0
+      },
+      "params_after": {
+        "sma_fast": 22,
+        "sma_slow": 54,
+        "rsi_buy": 33.0,
+        "rsi_sell": 66.0
+      },
+      "price_sources_ok": [
+        "coinbase",
+        "kraken",
+        "cryptocompare",
+        "yahoo_chart"
+      ]
+    },
+    {
+      "symbol": "LINKUSDT",
+      "status": "PASS",
+      "accuracy": 0.6452,
+      "tests": 62,
+      "params_before": {
+        "sma_fast": 22,
+        "sma_slow": 54,
+        "rsi_buy": 33.0,
+        "rsi_sell": 66.0
+      },
+      "params_after": {
+        "sma_fast": 24,
+        "sma_slow": 50,
+        "rsi_buy": 33.0,
+        "rsi_sell": 66.0
+      },
+      "price_sources_ok": [
+        "coinbase",
+        "cryptocompare",
+        "yahoo_chart"
+      ]
+    },
+    {
+      "symbol": "SOLUSDT",
+      "status": "PASS",
+      "accuracy": 0.6034,
+      "tests": 58,
+      "params_before": {
+        "sma_fast": 24,
+        "sma_slow": 50,
+        "rsi_buy": 33.0,
+        "rsi_sell": 66.0
+      },
+      "params_after": {
+        "sma_fast": 22,
+        "sma_slow": 50,
+        "rsi_buy": 35.0,
+        "rsi_sell": 64.0
+      },
+      "price_sources_ok": [
+        "coinbase",
+        "cryptocompare",
+        "yahoo_chart"
+      ]
+    },
+    {
+      "symbol": "ADAUSDT",
+      "status": "PASS",
+      "accuracy": 0.7143,
+      "tests": 56,
+      "params_before": {
+        "sma_fast": 22,
+        "sma_slow": 50,
+        "rsi_buy": 35.0,
+        "rsi_sell": 64.0
+      },
+      "params_after": {
+        "sma_fast": 20,
+        "sma_slow": 54,
+        "rsi_buy": 33.0,
+        "rsi_sell": 62.0
+      },
+      "price_sources_ok": [
+        "coinbase",
+        "cryptocompare",
+        "yahoo_chart"
+      ]
+    },
+    {
+      "symbol": "ETHUSDT",
+      "status": "PASS",
+      "accuracy": 0.5893,
+      "tests": 56,
+      "params_before": {
+        "sma_fast": 20,
+        "sma_slow": 54,
+        "rsi_buy": 33.0,
+        "rsi_sell": 62.0
+      },
+      "params_after": {
+        "sma_fast": 20,
+        "sma_slow": 58,
+        "rsi_buy": 31.0,
+        "rsi_sell": 60.0
+      },
+      "price_sources_ok": [
+        "coinbase",
+        "kraken",
+        "cryptocompare",
+        "yahoo_chart"
+      ]
+    }
+  ]
+}

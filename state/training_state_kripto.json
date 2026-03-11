@@ -1,0 +1,16 @@
+{
+  "score": 210,
+  "params": {
+    "sma_fast": 10,
+    "sma_slow": 90,
+    "rsi_buy": 20.0,
+    "rsi_sell": 55.0,
+    "sentiment_weight": 0.2,
+    "adx_min": 18.0,
+    "atr_mult": 1.5,
+    "risk_pct": 0.01,
+    "vcp_mode": "FILTER",
+    "capital": 100000.0
+  },
+  "last_updated": "2026-03-10T22:56:07.792364+00:00"
+}

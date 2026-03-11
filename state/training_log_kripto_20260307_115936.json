@@ -1,0 +1,530 @@
+{
+  "scope": "kripto",
+  "run_at": "2026-03-07T11:59:36.650523+00:00",
+  "sample_symbols": [
+    "AVAXUSDT",
+    "BNBUSDT",
+    "ADAUSDT",
+    "SOLUSDT",
+    "ETHUSDT"
+  ],
+  "scope_points_delta": 1,
+  "score_before": 139,
+  "score_after": 140,
+  "run_at_wib": "2026-03-07 18:59:36 WIB",
+  "params_before_scope": {
+    "sma_fast": 8,
+    "sma_slow": 86,
+    "rsi_buy": 20.0,
+    "rsi_sell": 55.0,
+    "sentiment_weight": 0.2,
+    "adx_min": 11.0,
+    "atr_mult": 1.5,
+    "risk_pct": 0.01,
+    "vcp_mode": "FILTER",
+    "capital": 100000.0
+  },
+  "params_after": {
+    "sma_fast": 12,
+    "sma_slow": 86,
+    "rsi_buy": 20.0,
+    "rsi_sell": 55.0,
+    "sentiment_weight": 0.2,
+    "adx_min": 14.0,
+    "atr_mult": 1.5,
+    "risk_pct": 0.01,
+    "vcp_mode": "FILTER",
+    "capital": 100000.0
+  },
+  "objective_mode": "WIN_RATE_FIRST_RISK_CAPPED",
+  "pass_count": 3,
+  "fail_count": 2,
+  "symbol_pass_rate": 0.6,
+  "symbol_fail_rate": 0.4,
+  "directional_hit_rate": 0.6107,
+  "risk_cap_pct": 0.02,
+  "risk_cap_compliance_rate": 1.0,
+  "risk_cap_consistent": true,
+  "avg_r_multiple_proxy": 0.4608,
+  "results": [
+    {
+      "symbol": "AVAXUSDT",
+      "status": "PASS",
+      "accuracy": 0.6167,
+      "tests": 60,
+      "win_objective": 0.898,
+      "risk_cap_pct": 0.02,
+      "risk_cap_compliance_rate": 1.0,
+      "risk_violations": 0,
+      "avg_risk_pct_capital": 0.01,
+      "avg_notional_pct_capital": 0.1007,
+      "avg_r_multiple_proxy": 0.4741,
+      "params_before": {
+        "sma_fast": 8,
+        "sma_slow": 86,
+        "rsi_buy": 20.0,
+        "rsi_sell": 55.0,
+        "sentiment_weight": 0.2,
+        "adx_min": 11.0,
+        "atr_mult": 1.5,
+        "risk_pct": 0.01,
+        "vcp_mode": "FILTER",
+        "capital": 100000.0
+      },
+      "params_after": {
+        "sma_fast": 8,
+        "sma_slow": 86,
+        "rsi_buy": 20.0,
+        "rsi_sell": 55.0,
+        "sentiment_weight": 0.2,
+        "adx_min": 11.0,
+        "atr_mult": 1.5,
+        "risk_pct": 0.01,
+        "vcp_mode": "FILTER",
+        "capital": 100000.0
+      },
+      "price_sources_ok": [
+        "coinbase",
+        "kraken",
+        "cryptocompare",
+        "yahoo_chart"
+      ],
+      "news_sources_ok": [
+        "google_news",
+        "coindesk",
+        "gdelt"
+      ],
+      "news_sources_failed": {
+        "bing_news": "empty",
+        "yahoo_rss": "empty"
+      },
+      "sentiment_score": -0.0186,
+      "sentiment_confidence": 0.719,
+      "sentiment_relevance": 0.4772,
+      "surprise_score": 0.0,
+      "event_type": "generic",
+      "high_impact_event": false,
+      "source_tier_score": 0.8167,
+      "sentiment_gated": false,
+      "data_range_start": "2025-03-23",
+      "data_range_end": "2026-03-07",
+      "backtest_samples": [],
+      "backtest_chart": "/root/.ductor/workspace/output_to_user/backtest_chart_kripto_AVAXUSDT_20260307_115859.png"
+    },
+    {
+      "symbol": "BNBUSDT",
+      "status": "FAIL",
+      "reason": "INSUFFICIENT_PRICE_DATA_OR_SOURCES",
+      "price_sources_ok": [
+        "coinbase",
+        "kraken",
+        "cryptocompare",
+        "yahoo_chart"
+      ],
+      "price_sources_failed": {
+        "binance": "HTTP Error 403: Forbidden"
+      },
+      "news_sources_ok": [
+        "google_news",
+        "coindesk",
+        "wsj_markets"
+      ],
+      "news_sources_failed": {
+        "bing_news": "empty",
+        "yahoo_rss": "empty",
+        "gdelt": "HTTP Error 429: Too Many Requests"
+      },
+      "sentiment_score": -0.0964,
+      "sentiment_confidence": 0.7275,
+      "sentiment_relevance": 0.45,
+      "surprise_score": 0.0,
+      "event_type": "generic",
+      "high_impact_event": false,
+      "source_tier_score": 0.9,
+      "sentiment_gated": false,
+      "data_range_start": "2025-10-22",
+      "data_range_end": "2026-03-07"
+    },
+    {
+      "symbol": "ADAUSDT",
+      "status": "PASS",
+      "accuracy": 0.619,
+      "tests": 63,
+      "win_objective": 0.8973,
+      "risk_cap_pct": 0.02,
+      "risk_cap_compliance_rate": 1.0,
+      "risk_violations": 0,
+      "avg_risk_pct_capital": 0.01,
+      "avg_notional_pct_capital": 0.098,
+      "avg_r_multiple_proxy": 0.4175,
+      "params_before": {
+        "sma_fast": 8,
+        "sma_slow": 86,
+        "rsi_buy": 20.0,
+        "rsi_sell": 55.0,
+        "sentiment_weight": 0.2,
+        "adx_min": 11.0,
+        "atr_mult": 1.5,
+        "risk_pct": 0.01,
+        "vcp_mode": "FILTER",
+        "capital": 100000.0
+      },
+      "params_after": {
+        "sma_fast": 10,
+        "sma_slow": 82,
+        "rsi_buy": 20.0,
+        "rsi_sell": 55.0,
+        "sentiment_weight": 0.2,
+        "adx_min": 10.0,
+        "atr_mult": 1.5,
+        "risk_pct": 0.01,
+        "vcp_mode": "FILTER",
+        "capital": 100000.0
+      },
+      "price_sources_ok": [
+        "kraken",
+        "cryptocompare",
+        "yahoo_chart"
+      ],
+      "news_sources_ok": [
+        "google_news",
+        "coindesk",
+        "wsj_markets"
+      ],
+      "news_sources_failed": {
+        "bing_news": "empty",
+        "yahoo_rss": "empty",
+        "gdelt": "HTTP Error 429: Too Many Requests"
+      },
+      "sentiment_score": -0.0889,
+      "sentiment_confidence": 0.7373,
+      "sentiment_relevance": 0.4827,
+      "surprise_score": 0.0,
+      "event_type": "generic",
+      "high_impact_event": false,
+      "source_tier_score": 0.9,
+      "sentiment_gated": false,
+      "data_range_start": "2025-03-08",
+      "data_range_end": "2026-03-07",
+      "backtest_samples": [
+        {
+          "index": 120,
+          "price_now": 0.5857,
+          "predicted_price_3w": 0.5681,
+          "actual_price_3w": 0.8898,
+          "predicted_direction": "down",
+          "actual_direction": "up",
+          "risk_pct_capital": 0.01,
+          "r_multiple_proxy": -6.5744,
+          "is_correct": false
+        },
+        {
+          "index": 123,
+          "price_now": 0.623,
+          "predicted_price_3w": 0.6043,
+          "actual_price_3w": 0.8057,
+          "predicted_direction": "down",
+          "actual_direction": "up",
+          "risk_pct_capital": 0.01,
+          "r_multiple_proxy": -4.0976,
+          "is_correct": false
+        },
+        {
+          "index": 132,
+          "price_now": 0.8162,
+          "predicted_price_3w": 0.8407,
+          "actual_price_3w": 0.6974,
+          "predicted_direction": "up",
+          "actual_direction": "down",
+          "risk_pct_capital": 0.01,
+          "r_multiple_proxy": -1.525,
+          "is_correct": false
+        },
+        {
+          "index": 135,
+          "price_now": 0.8898,
+          "predicted_price_3w": 0.9165,
+          "actual_price_3w": 0.7258,
+          "predicted_direction": "up",
+          "actual_direction": "down",
+          "risk_pct_capital": 0.01,
+          "r_multiple_proxy": -1.7995,
+          "is_correct": false
+        },
+        {
+          "index": 138,
+          "price_now": 0.8057,
+          "predicted_price_3w": 0.8299,
+          "actual_price_3w": 0.7907,
+          "predicted_direction": "up",
+          "actual_direction": "down",
+          "risk_pct_capital": 0.01,
+          "r_multiple_proxy": -0.1433,
+          "is_correct": false
+        },
+        {
+          "index": 141,
+          "price_now": 0.8319,
+          "predicted_price_3w": 0.8569,
+          "actual_price_3w": 0.7742,
+          "predicted_direction": "up",
+          "actual_direction": "down",
+          "risk_pct_capital": 0.01,
+          "r_multiple_proxy": -0.6257,
+          "is_correct": false
+        },
+        {
+          "index": 144,
+          "price_now": 0.7631,
+          "predicted_price_3w": 0.786,
+          "actual_price_3w": 0.9265,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "risk_pct_capital": 0.01,
+          "r_multiple_proxy": 1.7015,
+          "is_correct": true
+        },
+        {
+          "index": 147,
+          "price_now": 0.6974,
+          "predicted_price_3w": 0.7183,
+          "actual_price_3w": 0.9614,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "risk_pct_capital": 0.01,
+          "r_multiple_proxy": 3.0584,
+          "is_correct": true
+        },
+        {
+          "index": 150,
+          "price_now": 0.7258,
+          "predicted_price_3w": 0.7476,
+          "actual_price_3w": 0.881,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "risk_pct_capital": 0.01,
+          "r_multiple_proxy": 1.9903,
+          "is_correct": true
+        },
+        {
+          "index": 153,
+          "price_now": 0.7907,
+          "predicted_price_3w": 0.8144,
+          "actual_price_3w": 0.9134,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "risk_pct_capital": 0.01,
+          "r_multiple_proxy": 1.8662,
+          "is_correct": true
+        }
+      ],
+      "backtest_chart": "/root/.ductor/workspace/output_to_user/backtest_chart_kripto_ADAUSDT_20260307_115914.png"
+    },
+    {
+      "symbol": "SOLUSDT",
+      "status": "PASS",
+      "accuracy": 0.5965,
+      "tests": 57,
+      "win_objective": 0.8853,
+      "risk_cap_pct": 0.02,
+      "risk_cap_compliance_rate": 1.0,
+      "risk_violations": 0,
+      "avg_risk_pct_capital": 0.01,
+      "avg_notional_pct_capital": 0.1092,
+      "avg_r_multiple_proxy": 0.4908,
+      "params_before": {
+        "sma_fast": 10,
+        "sma_slow": 82,
+        "rsi_buy": 20.0,
+        "rsi_sell": 55.0,
+        "sentiment_weight": 0.2,
+        "adx_min": 10.0,
+        "atr_mult": 1.5,
+        "risk_pct": 0.01,
+        "vcp_mode": "FILTER",
+        "capital": 100000.0
+      },
+      "params_after": {
+        "sma_fast": 12,
+        "sma_slow": 86,
+        "rsi_buy": 20.0,
+        "rsi_sell": 55.0,
+        "sentiment_weight": 0.2,
+        "adx_min": 14.0,
+        "atr_mult": 1.5,
+        "risk_pct": 0.01,
+        "vcp_mode": "FILTER",
+        "capital": 100000.0
+      },
+      "price_sources_ok": [
+        "coinbase",
+        "kraken",
+        "cryptocompare",
+        "yahoo_chart"
+      ],
+      "news_sources_ok": [
+        "google_news",
+        "bing_news",
+        "coindesk"
+      ],
+      "news_sources_failed": {
+        "yahoo_rss": "empty"
+      },
+      "sentiment_score": -0.0828,
+      "sentiment_confidence": 0.7372,
+      "sentiment_relevance": 0.5156,
+      "surprise_score": 0.0,
+      "event_type": "generic",
+      "high_impact_event": false,
+      "source_tier_score": 0.85,
+      "sentiment_gated": false,
+      "data_range_start": "2025-03-23",
+      "data_range_end": "2026-03-07",
+      "backtest_samples": [
+        {
+          "index": 120,
+          "price_now": 195.83,
+          "predicted_price_3w": 201.7049,
+          "actual_price_3w": 164.07,
+          "predicted_direction": "up",
+          "actual_direction": "down",
+          "risk_pct_capital": 0.01,
+          "r_multiple_proxy": -2.3669,
+          "is_correct": false
+        },
+        {
+          "index": 123,
+          "price_now": 182.96,
+          "predicted_price_3w": 188.4488,
+          "actual_price_3w": 176.84,
+          "predicted_direction": "up",
+          "actual_direction": "down",
+          "risk_pct_capital": 0.01,
+          "r_multiple_proxy": -0.3801,
+          "is_correct": false
+        },
+        {
+          "index": 126,
+          "price_now": 188.71,
+          "predicted_price_3w": 194.3713,
+          "actual_price_3w": 174.89,
+          "predicted_direction": "up",
+          "actual_direction": "down",
+          "risk_pct_capital": 0.01,
+          "r_multiple_proxy": -0.8386,
+          "is_correct": false
+        },
+        {
+          "index": 129,
+          "price_now": 177.76,
+          "predicted_price_3w": 183.0928,
+          "actual_price_3w": 192.61,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "risk_pct_capital": 0.01,
+          "r_multiple_proxy": 0.8777,
+          "is_correct": true
+        },
+        {
+          "index": 135,
+          "price_now": 164.07,
+          "predicted_price_3w": 168.9921,
+          "actual_price_3w": 187.96,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "risk_pct_capital": 0.01,
+          "r_multiple_proxy": 1.4762,
+          "is_correct": true
+        },
+        {
+          "index": 141,
+          "price_now": 174.89,
+          "predicted_price_3w": 180.1367,
+          "actual_price_3w": 195.87,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "risk_pct_capital": 0.01,
+          "r_multiple_proxy": 1.4697,
+          "is_correct": true
+        },
+        {
+          "index": 144,
+          "price_now": 192.61,
+          "predicted_price_3w": 198.3883,
+          "actual_price_3w": 205.1,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "risk_pct_capital": 0.01,
+          "r_multiple_proxy": 0.7373,
+          "is_correct": true
+        },
+        {
+          "index": 147,
+          "price_now": 191.15,
+          "predicted_price_3w": 196.8845,
+          "actual_price_3w": 197.32,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "risk_pct_capital": 0.01,
+          "r_multiple_proxy": 0.3657,
+          "is_correct": true
+        },
+        {
+          "index": 150,
+          "price_now": 187.96,
+          "predicted_price_3w": 193.5988,
+          "actual_price_3w": 202.32,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "risk_pct_capital": 0.01,
+          "r_multiple_proxy": 0.8204,
+          "is_correct": true
+        },
+        {
+          "index": 153,
+          "price_now": 204.06,
+          "predicted_price_3w": 210.1818,
+          "actual_price_3w": 206.34,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "risk_pct_capital": 0.01,
+          "r_multiple_proxy": 0.1117,
+          "is_correct": true
+        }
+      ],
+      "backtest_chart": "/root/.ductor/workspace/output_to_user/backtest_chart_kripto_SOLUSDT_20260307_115915.png"
+    },
+    {
+      "symbol": "ETHUSDT",
+      "status": "FAIL",
+      "reason": "INSUFFICIENT_PRICE_DATA_OR_SOURCES",
+      "price_sources_ok": [
+        "cryptocompare",
+        "yahoo_chart"
+      ],
+      "price_sources_failed": {
+        "binance": "HTTP Error 403: Forbidden",
+        "coinbase": "<urlopen error _ssl.c:1012: The handshake operation timed out>",
+        "kraken": "<urlopen error [Errno 104] Connection reset by peer>"
+      },
+      "news_sources_ok": [
+        "google_news",
+        "bing_news",
+        "coindesk"
+      ],
+      "news_sources_failed": {
+        "yahoo_rss": "empty"
+      },
+      "sentiment_score": -0.0908,
+      "sentiment_confidence": 0.7248,
+      "sentiment_relevance": 0.4743,
+      "surprise_score": 0.0,
+      "event_type": "generic",
+      "high_impact_event": false,
+      "source_tier_score": 0.85,
+      "sentiment_gated": false,
+      "data_range_start": "2025-03-07",
+      "data_range_end": "2026-03-07"
+    }
+  ]
+}

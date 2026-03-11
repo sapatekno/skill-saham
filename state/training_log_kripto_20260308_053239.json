@@ -1,0 +1,246 @@
+{
+  "scope": "kripto",
+  "run_at": "2026-03-08T05:32:39.595687+00:00",
+  "sample_symbols": [
+    "ETHUSDT",
+    "BTCUSDT",
+    "XRPUSDT",
+    "SOLUSDT",
+    "BNBUSDT"
+  ],
+  "scope_points_delta": -5,
+  "score_before": 236,
+  "score_after": 231,
+  "run_at_wib": "2026-03-08 12:32:39 WIB",
+  "params_before_scope": {
+    "sma_fast": 10,
+    "sma_slow": 90,
+    "rsi_buy": 20.0,
+    "rsi_sell": 55.0,
+    "sentiment_weight": 0.2,
+    "adx_min": 18.0,
+    "atr_mult": 1.5,
+    "risk_pct": 0.01,
+    "vcp_mode": "FILTER",
+    "capital": 100000.0
+  },
+  "params_after_tuning": {
+    "sma_fast": 10,
+    "sma_slow": 90,
+    "rsi_buy": 20.0,
+    "rsi_sell": 55.0,
+    "sentiment_weight": 0.2,
+    "adx_min": 18.0,
+    "atr_mult": 1.5,
+    "risk_pct": 0.01,
+    "vcp_mode": "FILTER",
+    "capital": 100000.0
+  },
+  "objective_mode": "WIN_RATE_FIRST_RISK_CAPPED",
+  "pass_count": 0,
+  "fail_count": 5,
+  "symbol_pass_rate": 0.0,
+  "symbol_fail_rate": 1.0,
+  "directional_hit_rate": 0.0,
+  "risk_cap_pct": 0.02,
+  "risk_cap_compliance_rate": 0.0,
+  "risk_cap_consistent": true,
+  "avg_r_multiple_proxy": 0.0,
+  "results": [
+    {
+      "symbol": "ETHUSDT",
+      "status": "FAIL",
+      "reason": "INSUFFICIENT_PRICE_DATA_OR_SOURCES",
+      "price_sources_ok": [
+        "cryptocompare",
+        "yahoo_chart"
+      ],
+      "price_sources_failed": {
+        "binance": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'api.binance.com'. (_ssl.c:1029)>",
+        "coinbase": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'api.exchange.coinbase.com'. (_ssl.c:1029)>",
+        "kraken": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'api.kraken.com'. (_ssl.c:1029)>"
+      },
+      "news_sources_ok": [
+        "google_news",
+        "bing_news",
+        "coindesk"
+      ],
+      "news_sources_failed": {
+        "yahoo_rss": "empty"
+      },
+      "sentiment_score": 0.1663,
+      "sentiment_confidence": 0.7313,
+      "sentiment_relevance": 0.464,
+      "surprise_score": 0.0,
+      "event_type": "generic",
+      "high_impact_event": false,
+      "source_tier_score": 0.9267,
+      "sentiment_gated": false,
+      "data_range_start": "2025-03-08",
+      "data_range_end": "2026-03-08"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "status": "FAIL",
+      "reason": "INSUFFICIENT_PRICE_DATA_OR_SOURCES",
+      "price_sources_ok": [
+        "cryptocompare",
+        "yahoo_chart"
+      ],
+      "price_sources_failed": {
+        "binance": "<urlopen error [Errno 101] Network is unreachable>",
+        "coinbase": "<urlopen error [Errno 101] Network is unreachable>",
+        "kraken": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'api.kraken.com'. (_ssl.c:1029)>"
+      },
+      "news_sources_ok": [
+        "google_news",
+        "bing_news",
+        "coindesk"
+      ],
+      "news_sources_failed": {
+        "yahoo_rss": "empty"
+      },
+      "sentiment_score": 0.1833,
+      "sentiment_confidence": 0.7268,
+      "sentiment_relevance": 0.45,
+      "surprise_score": 0.0,
+      "event_type": "generic",
+      "high_impact_event": false,
+      "source_tier_score": 0.9267,
+      "sentiment_gated": false,
+      "data_range_start": "2025-03-08",
+      "data_range_end": "2026-03-08"
+    },
+    {
+      "symbol": "XRPUSDT",
+      "status": "FAIL",
+      "reason": "INSUFFICIENT_PRICE_DATA_OR_SOURCES",
+      "price_sources_ok": [
+        "cryptocompare",
+        "yahoo_chart"
+      ],
+      "price_sources_failed": {
+        "binance": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'api.binance.com'. (_ssl.c:1029)>",
+        "coinbase": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'api.exchange.coinbase.com'. (_ssl.c:1029)>",
+        "kraken": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'api.kraken.com'. (_ssl.c:1029)>"
+      },
+      "news_sources_ok": [
+        "google_news",
+        "bing_news",
+        "coindesk"
+      ],
+      "news_sources_failed": {
+        "yahoo_rss": "empty"
+      },
+      "sentiment_score": 0.2352,
+      "sentiment_confidence": 0.7513,
+      "sentiment_relevance": 0.5263,
+      "surprise_score": 0.0,
+      "event_type": "generic",
+      "high_impact_event": false,
+      "source_tier_score": 0.9267,
+      "sentiment_gated": false,
+      "data_range_start": "2025-03-08",
+      "data_range_end": "2026-03-08"
+    },
+    {
+      "symbol": "SOLUSDT",
+      "status": "FAIL",
+      "reason": "INSUFFICIENT_PRICE_DATA_OR_SOURCES",
+      "price_sources_ok": [
+        "cryptocompare",
+        "yahoo_chart"
+      ],
+      "price_sources_failed": {
+        "binance": "<urlopen error [Errno 101] Network is unreachable>",
+        "coinbase": "<urlopen error [Errno 101] Network is unreachable>",
+        "kraken": "<urlopen error [Errno 101] Network is unreachable>"
+      },
+      "news_sources_ok": [
+        "google_news",
+        "bing_news",
+        "coindesk"
+      ],
+      "news_sources_failed": {
+        "yahoo_rss": "empty"
+      },
+      "sentiment_score": 0.154,
+      "sentiment_confidence": 0.7396,
+      "sentiment_relevance": 0.49,
+      "surprise_score": 0.0,
+      "event_type": "generic",
+      "high_impact_event": false,
+      "source_tier_score": 0.9267,
+      "sentiment_gated": false,
+      "data_range_start": "2025-03-08",
+      "data_range_end": "2026-03-08"
+    },
+    {
+      "symbol": "BNBUSDT",
+      "status": "FAIL",
+      "reason": "INSUFFICIENT_PRICE_DATA_OR_SOURCES",
+      "price_sources_ok": [
+        "cryptocompare",
+        "yahoo_chart"
+      ],
+      "price_sources_failed": {
+        "binance": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'api.binance.com'. (_ssl.c:1029)>",
+        "coinbase": "<urlopen error [Errno 101] Network is unreachable>",
+        "kraken": "<urlopen error [Errno 101] Network is unreachable>"
+      },
+      "news_sources_ok": [
+        "google_news",
+        "coindesk",
+        "wsj_markets"
+      ],
+      "news_sources_failed": {
+        "bing_news": "empty",
+        "yahoo_rss": "empty",
+        "gdelt": "HTTP Error 429: Too Many Requests"
+      },
+      "sentiment_score": 0.1724,
+      "sentiment_confidence": 0.7162,
+      "sentiment_relevance": 0.45,
+      "surprise_score": 0.0,
+      "event_type": "generic",
+      "high_impact_event": false,
+      "source_tier_score": 0.8733,
+      "sentiment_gated": false,
+      "data_range_start": "2025-03-08",
+      "data_range_end": "2026-03-08"
+    }
+  ],
+  "production_decision": {
+    "status": "rejected",
+    "reason": "RISK_COMPLIANCE_BREACH",
+    "win_drop_pp": 80.0,
+    "champion_win_rate": 0.8,
+    "challenger_win_rate": 0.0
+  },
+  "production_params_active": {
+    "sma_fast": 10,
+    "sma_slow": 90,
+    "rsi_buy": 20.0,
+    "rsi_sell": 55.0,
+    "sentiment_weight": 0.2,
+    "adx_min": 18.0,
+    "atr_mult": 1.5,
+    "risk_pct": 0.01,
+    "vcp_mode": "FILTER",
+    "capital": 100000.0
+  },
+  "production_config_changed": false,
+  "production_profile_path": "/root/.ductor/workspace/skills/skill-saham/state/production_profile.json",
+  "params_after": {
+    "sma_fast": 10,
+    "sma_slow": 90,
+    "rsi_buy": 20.0,
+    "rsi_sell": 55.0,
+    "sentiment_weight": 0.2,
+    "adx_min": 18.0,
+    "atr_mult": 1.5,
+    "risk_pct": 0.01,
+    "vcp_mode": "FILTER",
+    "capital": 100000.0
+  }
+}

@@ -1,0 +1,315 @@
+{
+  "scope": "us",
+  "run_at": "2026-03-07T09:45:54.128170+00:00",
+  "sample_symbols": [
+    "JPM",
+    "NVDA",
+    "TSLA",
+    "MSFT",
+    "AMD"
+  ],
+  "scope_points_delta": -1,
+  "score_before": 40,
+  "score_after": 39,
+  "run_at_wib": "2026-03-07 16:45:54 WIB",
+  "params_before_scope": {
+    "sma_fast": 20,
+    "sma_slow": 82,
+    "rsi_buy": 20.0,
+    "rsi_sell": 57.0,
+    "sentiment_weight": 0.2
+  },
+  "params_after": {
+    "sma_fast": 18,
+    "sma_slow": 78,
+    "rsi_buy": 20.0,
+    "rsi_sell": 55.0,
+    "sentiment_weight": 0.2
+  },
+  "results": [
+    {
+      "symbol": "JPM",
+      "status": "FAIL",
+      "accuracy": 1.0,
+      "tests": 2,
+      "params_before": {
+        "sma_fast": 20,
+        "sma_slow": 82,
+        "rsi_buy": 20.0,
+        "rsi_sell": 57.0,
+        "sentiment_weight": 0.2
+      },
+      "params_after": {
+        "sma_fast": 20,
+        "sma_slow": 82,
+        "rsi_buy": 20.0,
+        "rsi_sell": 57.0,
+        "sentiment_weight": 0.2
+      },
+      "price_sources_ok": [
+        "yahoo_chart",
+        "yahoo_chart_alt",
+        "yahoo_spark",
+        "stooq"
+      ],
+      "news_sources_ok": [
+        "google_news",
+        "bing_news",
+        "yahoo_rss"
+      ],
+      "news_sources_failed": {
+        "gdelt": "HTTP Error 429: Too Many Requests"
+      },
+      "sentiment_score": -0.0303,
+      "data_range_start": "2025-03-07",
+      "data_range_end": "2026-03-06",
+      "backtest_samples": [],
+      "backtest_chart": "/root/.ductor/workspace/output_to_user/backtest_chart_us_JPM_20260307_094513.png"
+    },
+    {
+      "symbol": "NVDA",
+      "status": "PASS",
+      "accuracy": 0.7727,
+      "tests": 22,
+      "params_before": {
+        "sma_fast": 20,
+        "sma_slow": 82,
+        "rsi_buy": 20.0,
+        "rsi_sell": 57.0,
+        "sentiment_weight": 0.2
+      },
+      "params_after": {
+        "sma_fast": 20,
+        "sma_slow": 82,
+        "rsi_buy": 20.0,
+        "rsi_sell": 57.0,
+        "sentiment_weight": 0.2
+      },
+      "price_sources_ok": [
+        "yahoo_chart",
+        "yahoo_chart_alt",
+        "yahoo_spark",
+        "stooq"
+      ],
+      "news_sources_ok": [
+        "google_news",
+        "bing_news",
+        "yahoo_rss"
+      ],
+      "news_sources_failed": {
+        "gdelt": "HTTP Error 429: Too Many Requests"
+      },
+      "sentiment_score": 0.0278,
+      "data_range_start": "2025-03-07",
+      "data_range_end": "2026-03-06",
+      "backtest_samples": [],
+      "backtest_chart": "/root/.ductor/workspace/output_to_user/backtest_chart_us_NVDA_20260307_094520.png"
+    },
+    {
+      "symbol": "TSLA",
+      "status": "FAIL",
+      "accuracy": 1.0,
+      "tests": 4,
+      "params_before": {
+        "sma_fast": 20,
+        "sma_slow": 82,
+        "rsi_buy": 20.0,
+        "rsi_sell": 57.0,
+        "sentiment_weight": 0.2
+      },
+      "params_after": {
+        "sma_fast": 20,
+        "sma_slow": 82,
+        "rsi_buy": 20.0,
+        "rsi_sell": 57.0,
+        "sentiment_weight": 0.2
+      },
+      "price_sources_ok": [
+        "yahoo_chart",
+        "yahoo_chart_alt",
+        "yahoo_spark",
+        "stooq"
+      ],
+      "news_sources_ok": [
+        "google_news",
+        "bing_news",
+        "yahoo_rss"
+      ],
+      "news_sources_failed": {
+        "gdelt": "HTTP Error 429: Too Many Requests"
+      },
+      "sentiment_score": -0.0278,
+      "data_range_start": "2025-03-07",
+      "data_range_end": "2026-03-06",
+      "backtest_samples": [],
+      "backtest_chart": "/root/.ductor/workspace/output_to_user/backtest_chart_us_TSLA_20260307_094526.png"
+    },
+    {
+      "symbol": "MSFT",
+      "status": "FAIL",
+      "accuracy": 0.5333,
+      "tests": 15,
+      "params_before": {
+        "sma_fast": 20,
+        "sma_slow": 82,
+        "rsi_buy": 20.0,
+        "rsi_sell": 57.0,
+        "sentiment_weight": 0.2
+      },
+      "params_after": {
+        "sma_fast": 18,
+        "sma_slow": 78,
+        "rsi_buy": 20.0,
+        "rsi_sell": 55.0,
+        "sentiment_weight": 0.2
+      },
+      "price_sources_ok": [
+        "yahoo_chart",
+        "yahoo_chart_alt",
+        "yahoo_spark",
+        "stooq"
+      ],
+      "news_sources_ok": [
+        "google_news",
+        "bing_news",
+        "gdelt",
+        "yahoo_rss"
+      ],
+      "news_sources_failed": {},
+      "sentiment_score": 0.1042,
+      "data_range_start": "2025-03-07",
+      "data_range_end": "2026-03-06",
+      "backtest_samples": [
+        {
+          "index": 120,
+          "price_now": 509.64,
+          "predicted_price_3w": 524.9292,
+          "actual_price_3w": 517.93,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        },
+        {
+          "index": 123,
+          "price_now": 505.35,
+          "predicted_price_3w": 520.5105,
+          "actual_price_3w": 510.15,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        },
+        {
+          "index": 126,
+          "price_now": 498.2,
+          "predicted_price_3w": 513.146,
+          "actual_price_3w": 514.6,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        },
+        {
+          "index": 129,
+          "price_now": 501.01,
+          "predicted_price_3w": 516.0403,
+          "actual_price_3w": 515.74,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        },
+        {
+          "index": 132,
+          "price_now": 509.04,
+          "predicted_price_3w": 524.3112,
+          "actual_price_3w": 523.98,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        },
+        {
+          "index": 138,
+          "price_now": 510.15,
+          "predicted_price_3w": 525.4545,
+          "actual_price_3w": 513.43,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        },
+        {
+          "index": 144,
+          "price_now": 515.74,
+          "predicted_price_3w": 531.2122,
+          "actual_price_3w": 520.56,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        },
+        {
+          "index": 150,
+          "price_now": 510.96,
+          "predicted_price_3w": 526.2888,
+          "actual_price_3w": 517.81,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        },
+        {
+          "index": 153,
+          "price_now": 513.43,
+          "predicted_price_3w": 528.8329,
+          "actual_price_3w": 507.16,
+          "predicted_direction": "up",
+          "actual_direction": "down",
+          "is_correct": false
+        },
+        {
+          "index": 156,
+          "price_now": 516.79,
+          "predicted_price_3w": 532.2937,
+          "actual_price_3w": 506.0,
+          "predicted_direction": "up",
+          "actual_direction": "down",
+          "is_correct": false
+        }
+      ],
+      "backtest_chart": "/root/.ductor/workspace/output_to_user/backtest_chart_us_MSFT_20260307_094537.png"
+    },
+    {
+      "symbol": "AMD",
+      "status": "PASS",
+      "accuracy": 0.6522,
+      "tests": 23,
+      "params_before": {
+        "sma_fast": 18,
+        "sma_slow": 78,
+        "rsi_buy": 20.0,
+        "rsi_sell": 55.0,
+        "sentiment_weight": 0.2
+      },
+      "params_after": {
+        "sma_fast": 18,
+        "sma_slow": 78,
+        "rsi_buy": 20.0,
+        "rsi_sell": 55.0,
+        "sentiment_weight": 0.2
+      },
+      "price_sources_ok": [
+        "yahoo_chart",
+        "yahoo_chart_alt",
+        "yahoo_spark",
+        "stooq"
+      ],
+      "news_sources_ok": [
+        "google_news",
+        "bing_news",
+        "gdelt",
+        "yahoo_rss"
+      ],
+      "news_sources_failed": {},
+      "sentiment_score": 0.125,
+      "data_range_start": "2025-03-07",
+      "data_range_end": "2026-03-06",
+      "backtest_samples": [],
+      "backtest_chart": "/root/.ductor/workspace/output_to_user/backtest_chart_us_AMD_20260307_094554.png"
+    }
+  ]
+}

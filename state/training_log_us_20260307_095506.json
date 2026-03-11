@@ -1,0 +1,495 @@
+{
+  "scope": "us",
+  "run_at": "2026-03-07T09:55:06.631402+00:00",
+  "sample_symbols": [
+    "JPM",
+    "NVDA",
+    "AMD",
+    "TSLA",
+    "MSFT"
+  ],
+  "scope_points_delta": 5,
+  "score_before": 55,
+  "score_after": 60,
+  "run_at_wib": "2026-03-07 16:55:06 WIB",
+  "params_before_scope": {
+    "sma_fast": 18,
+    "sma_slow": 78,
+    "rsi_buy": 20.0,
+    "rsi_sell": 55.0,
+    "sentiment_weight": 0.2
+  },
+  "params_after": {
+    "sma_fast": 16,
+    "sma_slow": 74,
+    "rsi_buy": 20.0,
+    "rsi_sell": 55.0,
+    "sentiment_weight": 0.2
+  },
+  "results": [
+    {
+      "symbol": "JPM",
+      "status": "PASS",
+      "accuracy": 0.8095,
+      "tests": 21,
+      "params_before": {
+        "sma_fast": 18,
+        "sma_slow": 78,
+        "rsi_buy": 20.0,
+        "rsi_sell": 55.0,
+        "sentiment_weight": 0.2
+      },
+      "params_after": {
+        "sma_fast": 18,
+        "sma_slow": 78,
+        "rsi_buy": 20.0,
+        "rsi_sell": 55.0,
+        "sentiment_weight": 0.2
+      },
+      "price_sources_ok": [
+        "yahoo_chart",
+        "yahoo_chart_alt",
+        "yahoo_spark",
+        "stooq"
+      ],
+      "news_sources_ok": [
+        "google_news",
+        "bing_news",
+        "gdelt",
+        "yahoo_rss"
+      ],
+      "news_sources_failed": {},
+      "sentiment_score": 0.0444,
+      "data_range_start": "2025-03-07",
+      "data_range_end": "2026-03-06",
+      "backtest_samples": [],
+      "backtest_chart": "/root/.ductor/workspace/output_to_user/backtest_chart_us_JPM_20260307_095428.png"
+    },
+    {
+      "symbol": "NVDA",
+      "status": "PASS",
+      "accuracy": 0.7727,
+      "tests": 22,
+      "params_before": {
+        "sma_fast": 18,
+        "sma_slow": 78,
+        "rsi_buy": 20.0,
+        "rsi_sell": 55.0,
+        "sentiment_weight": 0.2
+      },
+      "params_after": {
+        "sma_fast": 20,
+        "sma_slow": 82,
+        "rsi_buy": 20.0,
+        "rsi_sell": 57.0,
+        "sentiment_weight": 0.2
+      },
+      "price_sources_ok": [
+        "yahoo_chart",
+        "yahoo_chart_alt",
+        "yahoo_spark",
+        "stooq"
+      ],
+      "news_sources_ok": [
+        "google_news",
+        "bing_news",
+        "gdelt",
+        "yahoo_rss"
+      ],
+      "news_sources_failed": {},
+      "sentiment_score": 0.0417,
+      "data_range_start": "2025-03-07",
+      "data_range_end": "2026-03-06",
+      "backtest_samples": [
+        {
+          "index": 123,
+          "price_now": 170.62,
+          "predicted_price_3w": 175.7386,
+          "actual_price_3w": 176.97,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        },
+        {
+          "index": 126,
+          "price_now": 168.31,
+          "predicted_price_3w": 173.3593,
+          "actual_price_3w": 181.85,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        },
+        {
+          "index": 129,
+          "price_now": 177.17,
+          "predicted_price_3w": 182.4851,
+          "actual_price_3w": 188.89,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        },
+        {
+          "index": 132,
+          "price_now": 174.88,
+          "predicted_price_3w": 180.1264,
+          "actual_price_3w": 185.04,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        },
+        {
+          "index": 135,
+          "price_now": 176.67,
+          "predicted_price_3w": 181.9701,
+          "actual_price_3w": 183.16,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        },
+        {
+          "index": 138,
+          "price_now": 176.97,
+          "predicted_price_3w": 182.2791,
+          "actual_price_3w": 179.83,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        },
+        {
+          "index": 150,
+          "price_now": 183.16,
+          "predicted_price_3w": 188.6548,
+          "actual_price_3w": 202.49,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        },
+        {
+          "index": 153,
+          "price_now": 179.83,
+          "predicted_price_3w": 185.2249,
+          "actual_price_3w": 195.21,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        },
+        {
+          "index": 156,
+          "price_now": 182.64,
+          "predicted_price_3w": 188.1192,
+          "actual_price_3w": 199.05,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        },
+        {
+          "index": 159,
+          "price_now": 182.16,
+          "predicted_price_3w": 187.6248,
+          "actual_price_3w": 186.86,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        }
+      ],
+      "backtest_chart": "/root/.ductor/workspace/output_to_user/backtest_chart_us_NVDA_20260307_095438.png"
+    },
+    {
+      "symbol": "AMD",
+      "status": "PASS",
+      "accuracy": 0.6522,
+      "tests": 23,
+      "params_before": {
+        "sma_fast": 20,
+        "sma_slow": 82,
+        "rsi_buy": 20.0,
+        "rsi_sell": 57.0,
+        "sentiment_weight": 0.2
+      },
+      "params_after": {
+        "sma_fast": 18,
+        "sma_slow": 78,
+        "rsi_buy": 20.0,
+        "rsi_sell": 55.0,
+        "sentiment_weight": 0.2
+      },
+      "price_sources_ok": [
+        "yahoo_chart",
+        "yahoo_chart_alt",
+        "yahoo_spark",
+        "stooq"
+      ],
+      "news_sources_ok": [
+        "google_news",
+        "bing_news",
+        "gdelt",
+        "yahoo_rss"
+      ],
+      "news_sources_failed": {},
+      "sentiment_score": 0.125,
+      "data_range_start": "2025-03-07",
+      "data_range_end": "2026-03-06",
+      "backtest_samples": [
+        {
+          "index": 120,
+          "price_now": 168.58,
+          "predicted_price_3w": 173.6374,
+          "actual_price_3w": 157.39,
+          "predicted_direction": "up",
+          "actual_direction": "down",
+          "is_correct": false
+        },
+        {
+          "index": 123,
+          "price_now": 162.13,
+          "predicted_price_3w": 166.9939,
+          "actual_price_3w": 160.88,
+          "predicted_direction": "up",
+          "actual_direction": "down",
+          "is_correct": false
+        },
+        {
+          "index": 126,
+          "price_now": 151.41,
+          "predicted_price_3w": 155.9523,
+          "actual_price_3w": 161.36,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        },
+        {
+          "index": 129,
+          "price_now": 155.67,
+          "predicted_price_3w": 160.3401,
+          "actual_price_3w": 169.73,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        },
+        {
+          "index": 132,
+          "price_now": 160.46,
+          "predicted_price_3w": 165.2738,
+          "actual_price_3w": 211.51,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        },
+        {
+          "index": 135,
+          "price_now": 157.39,
+          "predicted_price_3w": 162.1117,
+          "actual_price_3w": 214.9,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        },
+        {
+          "index": 138,
+          "price_now": 160.88,
+          "predicted_price_3w": 165.7064,
+          "actual_price_3w": 238.6,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        },
+        {
+          "index": 141,
+          "price_now": 161.36,
+          "predicted_price_3w": 166.2008,
+          "actual_price_3w": 240.56,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        },
+        {
+          "index": 177,
+          "price_now": 230.29,
+          "predicted_price_3w": 237.1987,
+          "actual_price_3w": 221.42,
+          "predicted_direction": "up",
+          "actual_direction": "down",
+          "is_correct": false
+        },
+        {
+          "index": 180,
+          "price_now": 203.78,
+          "predicted_price_3w": 209.8934,
+          "actual_price_3w": 207.58,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        }
+      ],
+      "backtest_chart": "/root/.ductor/workspace/output_to_user/backtest_chart_us_AMD_20260307_095449.png"
+    },
+    {
+      "symbol": "TSLA",
+      "status": "PASS",
+      "accuracy": 0.6842,
+      "tests": 19,
+      "params_before": {
+        "sma_fast": 18,
+        "sma_slow": 78,
+        "rsi_buy": 20.0,
+        "rsi_sell": 55.0,
+        "sentiment_weight": 0.2
+      },
+      "params_after": {
+        "sma_fast": 16,
+        "sma_slow": 74,
+        "rsi_buy": 20.0,
+        "rsi_sell": 55.0,
+        "sentiment_weight": 0.2
+      },
+      "price_sources_ok": [
+        "yahoo_chart",
+        "yahoo_chart_alt",
+        "yahoo_spark",
+        "stooq"
+      ],
+      "news_sources_ok": [
+        "google_news",
+        "bing_news",
+        "yahoo_rss"
+      ],
+      "news_sources_failed": {
+        "gdelt": "HTTP Error 429: Too Many Requests"
+      },
+      "sentiment_score": 0.0,
+      "data_range_start": "2025-03-07",
+      "data_range_end": "2026-03-06",
+      "backtest_samples": [
+        {
+          "index": 123,
+          "price_now": 334.09,
+          "predicted_price_3w": 344.1127,
+          "actual_price_3w": 442.79,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        },
+        {
+          "index": 150,
+          "price_now": 413.49,
+          "predicted_price_3w": 425.8947,
+          "actual_price_3w": 456.56,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        },
+        {
+          "index": 171,
+          "price_now": 445.23,
+          "predicted_price_3w": 458.5869,
+          "actual_price_3w": 429.24,
+          "predicted_direction": "up",
+          "actual_direction": "down",
+          "is_correct": false
+        },
+        {
+          "index": 174,
+          "price_now": 401.99,
+          "predicted_price_3w": 414.0497,
+          "actual_price_3w": 455.0,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        },
+        {
+          "index": 177,
+          "price_now": 401.25,
+          "predicted_price_3w": 413.2875,
+          "actual_price_3w": 451.45,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        },
+        {
+          "index": 180,
+          "price_now": 391.09,
+          "predicted_price_3w": 402.8227,
+          "actual_price_3w": 475.31,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        },
+        {
+          "index": 183,
+          "price_now": 426.58,
+          "predicted_price_3w": 439.3774,
+          "actual_price_3w": 483.37,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        },
+        {
+          "index": 186,
+          "price_now": 429.24,
+          "predicted_price_3w": 442.1172,
+          "actual_price_3w": 485.56,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        },
+        {
+          "index": 204,
+          "price_now": 459.64,
+          "predicted_price_3w": 473.4292,
+          "actual_price_3w": 431.44,
+          "predicted_direction": "up",
+          "actual_direction": "down",
+          "is_correct": false
+        },
+        {
+          "index": 207,
+          "price_now": 438.07,
+          "predicted_price_3w": 451.2121,
+          "actual_price_3w": 435.2,
+          "predicted_direction": "up",
+          "actual_direction": "down",
+          "is_correct": false
+        }
+      ],
+      "backtest_chart": "/root/.ductor/workspace/output_to_user/backtest_chart_us_TSLA_20260307_095455.png"
+    },
+    {
+      "symbol": "MSFT",
+      "status": "PASS",
+      "accuracy": 0.5714,
+      "tests": 14,
+      "params_before": {
+        "sma_fast": 16,
+        "sma_slow": 74,
+        "rsi_buy": 20.0,
+        "rsi_sell": 55.0,
+        "sentiment_weight": 0.2
+      },
+      "params_after": {
+        "sma_fast": 16,
+        "sma_slow": 74,
+        "rsi_buy": 20.0,
+        "rsi_sell": 55.0,
+        "sentiment_weight": 0.2
+      },
+      "price_sources_ok": [
+        "yahoo_chart",
+        "yahoo_chart_alt",
+        "yahoo_spark",
+        "stooq"
+      ],
+      "news_sources_ok": [
+        "google_news",
+        "bing_news",
+        "gdelt",
+        "yahoo_rss"
+      ],
+      "news_sources_failed": {},
+      "sentiment_score": 0.1042,
+      "data_range_start": "2025-03-07",
+      "data_range_end": "2026-03-06",
+      "backtest_samples": [],
+      "backtest_chart": "/root/.ductor/workspace/output_to_user/backtest_chart_us_MSFT_20260307_095506.png"
+    }
+  ]
+}

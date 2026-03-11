@@ -1,0 +1,463 @@
+{
+  "scope": "kripto",
+  "run_at": "2026-03-07T07:58:10.340352+00:00",
+  "sample_symbols": [
+    "DOGEUSDT",
+    "ETHUSDT",
+    "XRPUSDT",
+    "BNBUSDT",
+    "DOTUSDT"
+  ],
+  "scope_points_delta": -1,
+  "score_before": 8,
+  "score_after": 7,
+  "params_before_scope": {
+    "sma_fast": 10,
+    "sma_slow": 70,
+    "rsi_buy": 33.0,
+    "rsi_sell": 56.0
+  },
+  "params_after": {
+    "sma_fast": 12,
+    "sma_slow": 74,
+    "rsi_buy": 33.0,
+    "rsi_sell": 55.0,
+    "sentiment_weight": 0.8
+  },
+  "results": [
+    {
+      "symbol": "DOGEUSDT",
+      "status": "FAIL",
+      "accuracy": 0.5455,
+      "tests": 22,
+      "params_before": {
+        "sma_fast": 10,
+        "sma_slow": 70,
+        "rsi_buy": 33.0,
+        "rsi_sell": 56.0
+      },
+      "params_after": {
+        "sma_fast": 8,
+        "sma_slow": 70,
+        "rsi_buy": 31.0,
+        "rsi_sell": 55.0,
+        "sentiment_weight": 0.6000000000000001
+      },
+      "price_sources_ok": [
+        "coinbase",
+        "kraken",
+        "cryptocompare",
+        "yahoo_chart"
+      ],
+      "news_sources_ok": [
+        "google_news",
+        "gdelt",
+        "coindesk"
+      ],
+      "news_sources_failed": {
+        "bing_news": "empty",
+        "yahoo_rss": "empty"
+      },
+      "sentiment_score": 0.1389,
+      "backtest_samples": [
+        {
+          "index": 129,
+          "price_now": 0.22,
+          "predicted_price_3w": 0.2266,
+          "actual_price_3w": 0.224,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        },
+        {
+          "index": 132,
+          "price_now": 0.191,
+          "predicted_price_3w": 0.1967,
+          "actual_price_3w": 0.2347,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        },
+        {
+          "index": 135,
+          "price_now": 0.1998,
+          "predicted_price_3w": 0.2058,
+          "actual_price_3w": 0.2217,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        },
+        {
+          "index": 141,
+          "price_now": 0.2221,
+          "predicted_price_3w": 0.2288,
+          "actual_price_3w": 0.2184,
+          "predicted_direction": "up",
+          "actual_direction": "down",
+          "is_correct": false
+        },
+        {
+          "index": 144,
+          "price_now": 0.224,
+          "predicted_price_3w": 0.2307,
+          "actual_price_3w": 0.2139,
+          "predicted_direction": "up",
+          "actual_direction": "down",
+          "is_correct": false
+        },
+        {
+          "index": 150,
+          "price_now": 0.2217,
+          "predicted_price_3w": 0.2284,
+          "actual_price_3w": 0.2124,
+          "predicted_direction": "up",
+          "actual_direction": "down",
+          "is_correct": false
+        },
+        {
+          "index": 153,
+          "price_now": 0.2362,
+          "predicted_price_3w": 0.2433,
+          "actual_price_3w": 0.2288,
+          "predicted_direction": "up",
+          "actual_direction": "down",
+          "is_correct": false
+        },
+        {
+          "index": 156,
+          "price_now": 0.2184,
+          "predicted_price_3w": 0.225,
+          "actual_price_3w": 0.2454,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        },
+        {
+          "index": 159,
+          "price_now": 0.2139,
+          "predicted_price_3w": 0.2204,
+          "actual_price_3w": 0.2895,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        },
+        {
+          "index": 162,
+          "price_now": 0.2107,
+          "predicted_price_3w": 0.2171,
+          "actual_price_3w": 0.27,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        }
+      ],
+      "backtest_chart": "/root/.ductor/workspace/output_to_user/backtest_chart_kripto_DOGEUSDT_20260307_075658.png"
+    },
+    {
+      "symbol": "ETHUSDT",
+      "status": "PASS",
+      "accuracy": 0.6296,
+      "tests": 54,
+      "params_before": {
+        "sma_fast": 8,
+        "sma_slow": 70,
+        "rsi_buy": 31.0,
+        "rsi_sell": 55.0,
+        "sentiment_weight": 0.6000000000000001
+      },
+      "params_after": {
+        "sma_fast": 10,
+        "sma_slow": 70,
+        "rsi_buy": 31.0,
+        "rsi_sell": 57.0,
+        "sentiment_weight": 0.6000000000000001
+      },
+      "price_sources_ok": [
+        "coinbase",
+        "kraken",
+        "cryptocompare",
+        "yahoo_chart"
+      ],
+      "news_sources_ok": [
+        "google_news",
+        "bing_news",
+        "coindesk"
+      ],
+      "news_sources_failed": {
+        "gdelt": "HTTP Error 429: Too Many Requests",
+        "yahoo_rss": "empty"
+      },
+      "sentiment_score": 0.0,
+      "backtest_samples": [
+        {
+          "index": 132,
+          "price_now": 3392.8,
+          "predicted_price_3w": 3494.584,
+          "actual_price_3w": 4475.47,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        },
+        {
+          "index": 135,
+          "price_now": 3611.57,
+          "predicted_price_3w": 3719.9171,
+          "actual_price_3w": 4336.41,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        },
+        {
+          "index": 159,
+          "price_now": 4360.2,
+          "predicted_price_3w": 4491.006,
+          "actual_price_3w": 4669.0,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        },
+        {
+          "index": 162,
+          "price_now": 4314.76,
+          "predicted_price_3w": 4444.2028,
+          "actual_price_3w": 4502.7,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        },
+        {
+          "index": 165,
+          "price_now": 4298.37,
+          "predicted_price_3w": 4427.3211,
+          "actual_price_3w": 4471.0,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        },
+        {
+          "index": 168,
+          "price_now": 4305.56,
+          "predicted_price_3w": 4434.7268,
+          "actual_price_3w": 4202.42,
+          "predicted_direction": "up",
+          "actual_direction": "down",
+          "is_correct": false
+        },
+        {
+          "index": 171,
+          "price_now": 4350.0,
+          "predicted_price_3w": 4480.5,
+          "actual_price_3w": 3875.7,
+          "predicted_direction": "up",
+          "actual_direction": "down",
+          "is_correct": false
+        },
+        {
+          "index": 177,
+          "price_now": 4502.7,
+          "predicted_price_3w": 4637.781,
+          "actual_price_3w": 4350.52,
+          "predicted_direction": "up",
+          "actual_direction": "down",
+          "is_correct": false
+        },
+        {
+          "index": 180,
+          "price_now": 4471.0,
+          "predicted_price_3w": 4605.13,
+          "actual_price_3w": 4490.01,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        },
+        {
+          "index": 183,
+          "price_now": 4202.42,
+          "predicted_price_3w": 4328.4926,
+          "actual_price_3w": 4449.8,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        }
+      ],
+      "backtest_chart": "/root/.ductor/workspace/output_to_user/backtest_chart_kripto_ETHUSDT_20260307_075712.png"
+    },
+    {
+      "symbol": "XRPUSDT",
+      "status": "PASS",
+      "accuracy": 0.8723,
+      "tests": 47,
+      "params_before": {
+        "sma_fast": 10,
+        "sma_slow": 70,
+        "rsi_buy": 31.0,
+        "rsi_sell": 57.0,
+        "sentiment_weight": 0.6000000000000001
+      },
+      "params_after": {
+        "sma_fast": 12,
+        "sma_slow": 74,
+        "rsi_buy": 33.0,
+        "rsi_sell": 55.0,
+        "sentiment_weight": 0.8
+      },
+      "price_sources_ok": [
+        "coinbase",
+        "kraken",
+        "cryptocompare",
+        "yahoo_chart"
+      ],
+      "news_sources_ok": [
+        "google_news",
+        "bing_news",
+        "coindesk"
+      ],
+      "news_sources_failed": {
+        "gdelt": "HTTP Error 429: Too Many Requests",
+        "yahoo_rss": "empty"
+      },
+      "sentiment_score": -0.08,
+      "backtest_samples": [
+        {
+          "index": 168,
+          "price_now": 2.8769,
+          "predicted_price_3w": 2.7906,
+          "actual_price_3w": 2.8549,
+          "predicted_direction": "down",
+          "actual_direction": "down",
+          "is_correct": true
+        },
+        {
+          "index": 171,
+          "price_now": 2.9836,
+          "predicted_price_3w": 2.8941,
+          "actual_price_3w": 2.7445,
+          "predicted_direction": "down",
+          "actual_direction": "down",
+          "is_correct": true
+        },
+        {
+          "index": 174,
+          "price_now": 3.121,
+          "predicted_price_3w": 3.0274,
+          "actual_price_3w": 2.8687,
+          "predicted_direction": "down",
+          "actual_direction": "down",
+          "is_correct": true
+        },
+        {
+          "index": 177,
+          "price_now": 3.0382,
+          "predicted_price_3w": 2.9471,
+          "actual_price_3w": 2.9497,
+          "predicted_direction": "down",
+          "actual_direction": "down",
+          "is_correct": true
+        },
+        {
+          "index": 183,
+          "price_now": 2.8549,
+          "predicted_price_3w": 2.7693,
+          "actual_price_3w": 2.8532,
+          "predicted_direction": "down",
+          "actual_direction": "down",
+          "is_correct": true
+        },
+        {
+          "index": 186,
+          "price_now": 2.7445,
+          "predicted_price_3w": 2.6622,
+          "actual_price_3w": 2.3749,
+          "predicted_direction": "down",
+          "actual_direction": "down",
+          "is_correct": true
+        },
+        {
+          "index": 189,
+          "price_now": 2.8687,
+          "predicted_price_3w": 2.7826,
+          "actual_price_3w": 2.6073,
+          "predicted_direction": "down",
+          "actual_direction": "down",
+          "is_correct": true
+        },
+        {
+          "index": 192,
+          "price_now": 2.9497,
+          "predicted_price_3w": 2.8612,
+          "actual_price_3w": 2.3282,
+          "predicted_direction": "down",
+          "actual_direction": "down",
+          "is_correct": true
+        },
+        {
+          "index": 195,
+          "price_now": 2.9696,
+          "predicted_price_3w": 2.8805,
+          "actual_price_3w": 2.3913,
+          "predicted_direction": "down",
+          "actual_direction": "down",
+          "is_correct": true
+        },
+        {
+          "index": 198,
+          "price_now": 2.8532,
+          "predicted_price_3w": 2.7676,
+          "actual_price_3w": 2.3648,
+          "predicted_direction": "down",
+          "actual_direction": "down",
+          "is_correct": true
+        }
+      ],
+      "backtest_chart": "/root/.ductor/workspace/output_to_user/backtest_chart_kripto_XRPUSDT_20260307_075730.png"
+    },
+    {
+      "symbol": "BNBUSDT",
+      "status": "FAIL",
+      "reason": "INSUFFICIENT_NEWS_SOURCES",
+      "news_sources_ok": [
+        "google_news",
+        "coindesk"
+      ],
+      "news_sources_failed": {
+        "bing_news": "empty",
+        "gdelt": "HTTP Error 429: Too Many Requests",
+        "yahoo_rss": "empty"
+      },
+      "sentiment_score": 0.0417,
+      "price_sources_ok": [
+        "coinbase",
+        "kraken",
+        "cryptocompare",
+        "yahoo_chart"
+      ],
+      "price_sources_failed": {
+        "binance": "HTTP Error 403: Forbidden"
+      }
+    },
+    {
+      "symbol": "DOTUSDT",
+      "status": "FAIL",
+      "reason": "INSUFFICIENT_NEWS_SOURCES",
+      "news_sources_ok": [
+        "google_news",
+        "coindesk"
+      ],
+      "news_sources_failed": {
+        "bing_news": "empty",
+        "gdelt": "empty",
+        "yahoo_rss": "empty"
+      },
+      "sentiment_score": 0.0833,
+      "price_sources_ok": [
+        "kraken",
+        "cryptocompare",
+        "yahoo_chart"
+      ],
+      "price_sources_failed": {
+        "binance": "HTTP Error 403: Forbidden",
+        "coinbase": "<urlopen error [Errno 104] Connection reset by peer>"
+      }
+    }
+  ]
+}

@@ -1,0 +1,608 @@
+{
+  "scope": "indo",
+  "run_at": "2026-03-07T07:48:42.571214+00:00",
+  "sample_symbols": [
+    "BBCA",
+    "BMRI",
+    "TLKM",
+    "BBRI",
+    "INDF"
+  ],
+  "scope_points_delta": -1,
+  "score_before": 1,
+  "score_after": 0,
+  "params_before_scope": {
+    "sma_fast": 12,
+    "sma_slow": 42,
+    "rsi_buy": 39.0,
+    "rsi_sell": 66.0
+  },
+  "params_after": {
+    "sma_fast": 12,
+    "sma_slow": 30,
+    "rsi_buy": 41.0,
+    "rsi_sell": 62.0
+  },
+  "results": [
+    {
+      "symbol": "BBCA",
+      "status": "FAIL",
+      "accuracy": 0.52,
+      "tests": 25,
+      "params_before": {
+        "sma_fast": 12,
+        "sma_slow": 42,
+        "rsi_buy": 39.0,
+        "rsi_sell": 66.0
+      },
+      "params_after": {
+        "sma_fast": 10,
+        "sma_slow": 38,
+        "rsi_buy": 39.0,
+        "rsi_sell": 64.0
+      },
+      "price_sources_ok": [
+        "yahoo_chart",
+        "yahoo_chart_alt",
+        "yahoo_spark"
+      ],
+      "backtest_samples": [
+        {
+          "index": 120,
+          "price_now": 7925.0,
+          "predicted_price_3w": 7687.25,
+          "actual_price_3w": 7575.0,
+          "predicted_direction": "down",
+          "actual_direction": "down",
+          "is_correct": true
+        },
+        {
+          "index": 123,
+          "price_now": 7800.0,
+          "predicted_price_3w": 7566.0,
+          "actual_price_3w": 7400.0,
+          "predicted_direction": "down",
+          "actual_direction": "down",
+          "is_correct": true
+        },
+        {
+          "index": 126,
+          "price_now": 7775.0,
+          "predicted_price_3w": 7541.75,
+          "actual_price_3w": 7250.0,
+          "predicted_direction": "down",
+          "actual_direction": "down",
+          "is_correct": true
+        },
+        {
+          "index": 129,
+          "price_now": 7775.0,
+          "predicted_price_3w": 7541.75,
+          "actual_price_3w": 7875.0,
+          "predicted_direction": "down",
+          "actual_direction": "up",
+          "is_correct": false
+        },
+        {
+          "index": 135,
+          "price_now": 7575.0,
+          "predicted_price_3w": 7347.75,
+          "actual_price_3w": 8275.0,
+          "predicted_direction": "down",
+          "actual_direction": "up",
+          "is_correct": false
+        },
+        {
+          "index": 144,
+          "price_now": 7875.0,
+          "predicted_price_3w": 7638.75,
+          "actual_price_3w": 8575.0,
+          "predicted_direction": "down",
+          "actual_direction": "up",
+          "is_correct": false
+        },
+        {
+          "index": 147,
+          "price_now": 8325.0,
+          "predicted_price_3w": 8075.25,
+          "actual_price_3w": 8375.0,
+          "predicted_direction": "down",
+          "actual_direction": "up",
+          "is_correct": false
+        },
+        {
+          "index": 150,
+          "price_now": 8275.0,
+          "predicted_price_3w": 8523.25,
+          "actual_price_3w": 8400.0,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        },
+        {
+          "index": 159,
+          "price_now": 8575.0,
+          "predicted_price_3w": 8832.25,
+          "actual_price_3w": 8400.0,
+          "predicted_direction": "up",
+          "actual_direction": "down",
+          "is_correct": false
+        },
+        {
+          "index": 162,
+          "price_now": 8375.0,
+          "predicted_price_3w": 8626.25,
+          "actual_price_3w": 8225.0,
+          "predicted_direction": "up",
+          "actual_direction": "down",
+          "is_correct": false
+        }
+      ],
+      "backtest_chart": "/root/.ductor/workspace/output_to_user/backtest_chart_indo_BBCA_20260307_074832.png"
+    },
+    {
+      "symbol": "BMRI",
+      "status": "PASS",
+      "accuracy": 0.56,
+      "tests": 25,
+      "params_before": {
+        "sma_fast": 10,
+        "sma_slow": 38,
+        "rsi_buy": 39.0,
+        "rsi_sell": 64.0
+      },
+      "params_after": {
+        "sma_fast": 8,
+        "sma_slow": 34,
+        "rsi_buy": 39.0,
+        "rsi_sell": 66.0
+      },
+      "price_sources_ok": [
+        "yahoo_chart",
+        "yahoo_chart_alt",
+        "yahoo_spark"
+      ],
+      "backtest_samples": [
+        {
+          "index": 120,
+          "price_now": 4480.0,
+          "predicted_price_3w": 4345.6,
+          "actual_price_3w": 4290.0,
+          "predicted_direction": "down",
+          "actual_direction": "down",
+          "is_correct": true
+        },
+        {
+          "index": 129,
+          "price_now": 4400.0,
+          "predicted_price_3w": 4268.0,
+          "actual_price_3w": 4300.0,
+          "predicted_direction": "down",
+          "actual_direction": "down",
+          "is_correct": true
+        },
+        {
+          "index": 144,
+          "price_now": 4300.0,
+          "predicted_price_3w": 4171.0,
+          "actual_price_3w": 4730.0,
+          "predicted_direction": "down",
+          "actual_direction": "up",
+          "is_correct": false
+        },
+        {
+          "index": 147,
+          "price_now": 4430.0,
+          "predicted_price_3w": 4297.1,
+          "actual_price_3w": 4700.0,
+          "predicted_direction": "down",
+          "actual_direction": "up",
+          "is_correct": false
+        },
+        {
+          "index": 150,
+          "price_now": 4510.0,
+          "predicted_price_3w": 4645.3,
+          "actual_price_3w": 4790.0,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        },
+        {
+          "index": 153,
+          "price_now": 4720.0,
+          "predicted_price_3w": 4861.6,
+          "actual_price_3w": 4950.0,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        },
+        {
+          "index": 156,
+          "price_now": 4770.0,
+          "predicted_price_3w": 4913.1,
+          "actual_price_3w": 5025.0,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        },
+        {
+          "index": 159,
+          "price_now": 4730.0,
+          "predicted_price_3w": 4871.9,
+          "actual_price_3w": 4860.0,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        },
+        {
+          "index": 162,
+          "price_now": 4700.0,
+          "predicted_price_3w": 4841.0,
+          "actual_price_3w": 4920.0,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        },
+        {
+          "index": 165,
+          "price_now": 4790.0,
+          "predicted_price_3w": 4933.7,
+          "actual_price_3w": 4890.0,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        }
+      ],
+      "backtest_chart": "/root/.ductor/workspace/output_to_user/backtest_chart_indo_BMRI_20260307_074835.png"
+    },
+    {
+      "symbol": "TLKM",
+      "status": "FAIL",
+      "accuracy": 0.375,
+      "tests": 32,
+      "params_before": {
+        "sma_fast": 8,
+        "sma_slow": 34,
+        "rsi_buy": 39.0,
+        "rsi_sell": 66.0
+      },
+      "params_after": {
+        "sma_fast": 8,
+        "sma_slow": 30,
+        "rsi_buy": 41.0,
+        "rsi_sell": 66.0
+      },
+      "price_sources_ok": [
+        "yahoo_chart",
+        "yahoo_chart_alt",
+        "yahoo_spark"
+      ],
+      "backtest_samples": [
+        {
+          "index": 120,
+          "price_now": 3300.0,
+          "predicted_price_3w": 3201.0,
+          "actual_price_3w": 3010.0,
+          "predicted_direction": "down",
+          "actual_direction": "down",
+          "is_correct": true
+        },
+        {
+          "index": 123,
+          "price_now": 3230.0,
+          "predicted_price_3w": 3326.9,
+          "actual_price_3w": 3040.0,
+          "predicted_direction": "up",
+          "actual_direction": "down",
+          "is_correct": false
+        },
+        {
+          "index": 126,
+          "price_now": 3160.0,
+          "predicted_price_3w": 3254.8,
+          "actual_price_3w": 3080.0,
+          "predicted_direction": "up",
+          "actual_direction": "down",
+          "is_correct": false
+        },
+        {
+          "index": 129,
+          "price_now": 3080.0,
+          "predicted_price_3w": 2987.6,
+          "actual_price_3w": 2940.0,
+          "predicted_direction": "down",
+          "actual_direction": "down",
+          "is_correct": true
+        },
+        {
+          "index": 132,
+          "price_now": 3130.0,
+          "predicted_price_3w": 3036.1,
+          "actual_price_3w": 3360.0,
+          "predicted_direction": "down",
+          "actual_direction": "up",
+          "is_correct": false
+        },
+        {
+          "index": 138,
+          "price_now": 3040.0,
+          "predicted_price_3w": 2948.8,
+          "actual_price_3w": 3210.0,
+          "predicted_direction": "down",
+          "actual_direction": "up",
+          "is_correct": false
+        },
+        {
+          "index": 141,
+          "price_now": 3080.0,
+          "predicted_price_3w": 2987.6,
+          "actual_price_3w": 3540.0,
+          "predicted_direction": "down",
+          "actual_direction": "up",
+          "is_correct": false
+        },
+        {
+          "index": 144,
+          "price_now": 2940.0,
+          "predicted_price_3w": 2851.8,
+          "actual_price_3w": 3440.0,
+          "predicted_direction": "down",
+          "actual_direction": "up",
+          "is_correct": false
+        },
+        {
+          "index": 147,
+          "price_now": 3360.0,
+          "predicted_price_3w": 3259.2,
+          "actual_price_3w": 3500.0,
+          "predicted_direction": "down",
+          "actual_direction": "up",
+          "is_correct": false
+        },
+        {
+          "index": 150,
+          "price_now": 3400.0,
+          "predicted_price_3w": 3502.0,
+          "actual_price_3w": 3620.0,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        }
+      ],
+      "backtest_chart": "/root/.ductor/workspace/output_to_user/backtest_chart_indo_TLKM_20260307_074837.png"
+    },
+    {
+      "symbol": "BBRI",
+      "status": "FAIL",
+      "accuracy": 0.2692,
+      "tests": 26,
+      "params_before": {
+        "sma_fast": 8,
+        "sma_slow": 30,
+        "rsi_buy": 41.0,
+        "rsi_sell": 66.0
+      },
+      "params_after": {
+        "sma_fast": 10,
+        "sma_slow": 26,
+        "rsi_buy": 41.0,
+        "rsi_sell": 64.0
+      },
+      "price_sources_ok": [
+        "yahoo_chart",
+        "yahoo_chart_alt",
+        "yahoo_spark"
+      ],
+      "backtest_samples": [
+        {
+          "index": 120,
+          "price_now": 4130.0,
+          "predicted_price_3w": 4006.1,
+          "actual_price_3w": 3710.0,
+          "predicted_direction": "down",
+          "actual_direction": "down",
+          "is_correct": true
+        },
+        {
+          "index": 123,
+          "price_now": 4250.0,
+          "predicted_price_3w": 4122.5,
+          "actual_price_3w": 3730.0,
+          "predicted_direction": "down",
+          "actual_direction": "down",
+          "is_correct": true
+        },
+        {
+          "index": 126,
+          "price_now": 4170.0,
+          "predicted_price_3w": 4295.1,
+          "actual_price_3w": 3500.0,
+          "predicted_direction": "up",
+          "actual_direction": "down",
+          "is_correct": false
+        },
+        {
+          "index": 129,
+          "price_now": 3980.0,
+          "predicted_price_3w": 4099.4,
+          "actual_price_3w": 3680.0,
+          "predicted_direction": "up",
+          "actual_direction": "down",
+          "is_correct": false
+        },
+        {
+          "index": 144,
+          "price_now": 3680.0,
+          "predicted_price_3w": 3569.6,
+          "actual_price_3w": 3930.0,
+          "predicted_direction": "down",
+          "actual_direction": "up",
+          "is_correct": false
+        },
+        {
+          "index": 147,
+          "price_now": 3820.0,
+          "predicted_price_3w": 3705.4,
+          "actual_price_3w": 3870.0,
+          "predicted_direction": "down",
+          "actual_direction": "up",
+          "is_correct": false
+        },
+        {
+          "index": 150,
+          "price_now": 3850.0,
+          "predicted_price_3w": 3734.5,
+          "actual_price_3w": 3970.0,
+          "predicted_direction": "down",
+          "actual_direction": "up",
+          "is_correct": false
+        },
+        {
+          "index": 153,
+          "price_now": 3980.0,
+          "predicted_price_3w": 4099.4,
+          "actual_price_3w": 3960.0,
+          "predicted_direction": "up",
+          "actual_direction": "down",
+          "is_correct": false
+        },
+        {
+          "index": 156,
+          "price_now": 3980.0,
+          "predicted_price_3w": 4099.4,
+          "actual_price_3w": 3790.0,
+          "predicted_direction": "up",
+          "actual_direction": "down",
+          "is_correct": false
+        },
+        {
+          "index": 159,
+          "price_now": 3930.0,
+          "predicted_price_3w": 4047.9,
+          "actual_price_3w": 3670.0,
+          "predicted_direction": "up",
+          "actual_direction": "down",
+          "is_correct": false
+        }
+      ],
+      "backtest_chart": "/root/.ductor/workspace/output_to_user/backtest_chart_indo_BBRI_20260307_074839.png"
+    },
+    {
+      "symbol": "INDF",
+      "status": "PASS",
+      "accuracy": 0.68,
+      "tests": 25,
+      "params_before": {
+        "sma_fast": 10,
+        "sma_slow": 26,
+        "rsi_buy": 41.0,
+        "rsi_sell": 64.0
+      },
+      "params_after": {
+        "sma_fast": 12,
+        "sma_slow": 30,
+        "rsi_buy": 41.0,
+        "rsi_sell": 62.0
+      },
+      "price_sources_ok": [
+        "yahoo_chart",
+        "yahoo_chart_alt",
+        "yahoo_spark"
+      ],
+      "backtest_samples": [
+        {
+          "index": 120,
+          "price_now": 7650.0,
+          "predicted_price_3w": 7420.5,
+          "actual_price_3w": 7225.0,
+          "predicted_direction": "down",
+          "actual_direction": "down",
+          "is_correct": true
+        },
+        {
+          "index": 123,
+          "price_now": 7825.0,
+          "predicted_price_3w": 7590.25,
+          "actual_price_3w": 7200.0,
+          "predicted_direction": "down",
+          "actual_direction": "down",
+          "is_correct": true
+        },
+        {
+          "index": 126,
+          "price_now": 7875.0,
+          "predicted_price_3w": 7638.75,
+          "actual_price_3w": 6900.0,
+          "predicted_direction": "down",
+          "actual_direction": "down",
+          "is_correct": true
+        },
+        {
+          "index": 129,
+          "price_now": 7575.0,
+          "predicted_price_3w": 7802.25,
+          "actual_price_3w": 7250.0,
+          "predicted_direction": "up",
+          "actual_direction": "down",
+          "is_correct": false
+        },
+        {
+          "index": 132,
+          "price_now": 7025.0,
+          "predicted_price_3w": 7235.75,
+          "actual_price_3w": 7375.0,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        },
+        {
+          "index": 144,
+          "price_now": 7250.0,
+          "predicted_price_3w": 7032.5,
+          "actual_price_3w": 7100.0,
+          "predicted_direction": "down",
+          "actual_direction": "down",
+          "is_correct": true
+        },
+        {
+          "index": 147,
+          "price_now": 7375.0,
+          "predicted_price_3w": 7153.75,
+          "actual_price_3w": 7150.0,
+          "predicted_direction": "down",
+          "actual_direction": "down",
+          "is_correct": true
+        },
+        {
+          "index": 150,
+          "price_now": 7500.0,
+          "predicted_price_3w": 7275.0,
+          "actual_price_3w": 7000.0,
+          "predicted_direction": "down",
+          "actual_direction": "down",
+          "is_correct": true
+        },
+        {
+          "index": 153,
+          "price_now": 7400.0,
+          "predicted_price_3w": 7178.0,
+          "actual_price_3w": 7125.0,
+          "predicted_direction": "down",
+          "actual_direction": "down",
+          "is_correct": true
+        },
+        {
+          "index": 156,
+          "price_now": 7125.0,
+          "predicted_price_3w": 7338.75,
+          "actual_price_3w": 7425.0,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        }
+      ],
+      "backtest_chart": "/root/.ductor/workspace/output_to_user/backtest_chart_indo_INDF_20260307_074842.png"
+    }
+  ]
+}

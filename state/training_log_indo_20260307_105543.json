@@ -1,0 +1,204 @@
+{
+  "scope": "indo",
+  "run_at": "2026-03-07T10:55:43.147722+00:00",
+  "sample_symbols": [
+    "ANTM",
+    "UNVR",
+    "INDF",
+    "BBCA",
+    "ASII"
+  ],
+  "scope_points_delta": -5,
+  "score_before": -3,
+  "score_after": -8,
+  "run_at_wib": "2026-03-07 17:55:43 WIB",
+  "params_before_scope": {
+    "sma_fast": 14,
+    "sma_slow": 30,
+    "rsi_buy": 41.0,
+    "rsi_sell": 55.0,
+    "sentiment_weight": 0.8
+  },
+  "params_after": {
+    "sma_fast": 14,
+    "sma_slow": 30,
+    "rsi_buy": 41.0,
+    "rsi_sell": 55.0,
+    "sentiment_weight": 0.8
+  },
+  "objective_mode": "WIN_RATE_FIRST",
+  "pass_count": 0,
+  "fail_count": 5,
+  "symbol_pass_rate": 0.0,
+  "symbol_fail_rate": 1.0,
+  "directional_hit_rate": 0.0,
+  "results": [
+    {
+      "symbol": "ANTM",
+      "status": "FAIL",
+      "reason": "INSUFFICIENT_NEWS_SOURCES",
+      "news_sources_ok": [
+        "google_news",
+        "bing_news"
+      ],
+      "news_sources_failed": {
+        "gdelt": "empty",
+        "yahoo_rss": "empty"
+      },
+      "sentiment_score": 0.0833,
+      "data_range_start": "2025-03-06",
+      "data_range_end": "2026-03-06",
+      "price_sources_ok": [
+        "yahoo_chart",
+        "yahoo_chart_alt",
+        "yahoo_spark"
+      ],
+      "price_sources_failed": {
+        "yahoo_quote": "HTTP Error 401: Unauthorized",
+        "stooq": "empty stooq"
+      }
+    },
+    {
+      "symbol": "UNVR",
+      "status": "FAIL",
+      "reason": "INSUFFICIENT_NEWS_SOURCES",
+      "news_sources_ok": [
+        "google_news",
+        "bing_news"
+      ],
+      "news_sources_failed": {
+        "gdelt": "HTTP Error 429: Too Many Requests",
+        "yahoo_rss": "empty"
+      },
+      "sentiment_score": 0.0,
+      "data_range_start": "2025-03-06",
+      "data_range_end": "2026-03-06",
+      "price_sources_ok": [
+        "yahoo_chart",
+        "yahoo_chart_alt",
+        "yahoo_spark"
+      ],
+      "price_sources_failed": {
+        "yahoo_quote": "HTTP Error 401: Unauthorized",
+        "stooq": "empty stooq"
+      }
+    },
+    {
+      "symbol": "INDF",
+      "status": "FAIL",
+      "accuracy": 0.0,
+      "tests": 0,
+      "win_objective": 0.0,
+      "params_before": {
+        "sma_fast": 14,
+        "sma_slow": 30,
+        "rsi_buy": 41.0,
+        "rsi_sell": 55.0,
+        "sentiment_weight": 0.8
+      },
+      "params_after": {
+        "sma_fast": 14,
+        "sma_slow": 30,
+        "rsi_buy": 41.0,
+        "rsi_sell": 55.0,
+        "sentiment_weight": 0.8
+      },
+      "price_sources_ok": [
+        "yahoo_chart",
+        "yahoo_chart_alt",
+        "yahoo_spark"
+      ],
+      "news_sources_ok": [
+        "google_news",
+        "bing_news",
+        "yahoo_rss"
+      ],
+      "news_sources_failed": {
+        "gdelt": "empty"
+      },
+      "sentiment_score": 0.0,
+      "data_range_start": "2025-03-06",
+      "data_range_end": "2026-03-06",
+      "backtest_samples": [],
+      "backtest_chart": "/root/.ductor/workspace/output_to_user/backtest_chart_indo_INDF_20260307_105527.png"
+    },
+    {
+      "symbol": "BBCA",
+      "status": "FAIL",
+      "accuracy": 0.0,
+      "tests": 0,
+      "win_objective": 0.0,
+      "params_before": {
+        "sma_fast": 14,
+        "sma_slow": 30,
+        "rsi_buy": 41.0,
+        "rsi_sell": 55.0,
+        "sentiment_weight": 0.8
+      },
+      "params_after": {
+        "sma_fast": 14,
+        "sma_slow": 30,
+        "rsi_buy": 41.0,
+        "rsi_sell": 55.0,
+        "sentiment_weight": 0.8
+      },
+      "price_sources_ok": [
+        "yahoo_chart",
+        "yahoo_chart_alt",
+        "yahoo_spark"
+      ],
+      "news_sources_ok": [
+        "google_news",
+        "bing_news",
+        "yahoo_rss"
+      ],
+      "news_sources_failed": {
+        "gdelt": "empty"
+      },
+      "sentiment_score": 0.0,
+      "data_range_start": "2025-03-06",
+      "data_range_end": "2026-03-06",
+      "backtest_samples": [],
+      "backtest_chart": "/root/.ductor/workspace/output_to_user/backtest_chart_indo_BBCA_20260307_105535.png"
+    },
+    {
+      "symbol": "ASII",
+      "status": "FAIL",
+      "accuracy": 0.0,
+      "tests": 0,
+      "win_objective": 0.0,
+      "params_before": {
+        "sma_fast": 14,
+        "sma_slow": 30,
+        "rsi_buy": 41.0,
+        "rsi_sell": 55.0,
+        "sentiment_weight": 0.8
+      },
+      "params_after": {
+        "sma_fast": 14,
+        "sma_slow": 30,
+        "rsi_buy": 41.0,
+        "rsi_sell": 55.0,
+        "sentiment_weight": 0.8
+      },
+      "price_sources_ok": [
+        "yahoo_chart",
+        "yahoo_chart_alt",
+        "yahoo_spark"
+      ],
+      "news_sources_ok": [
+        "google_news",
+        "bing_news",
+        "yahoo_rss"
+      ],
+      "news_sources_failed": {
+        "gdelt": "empty"
+      },
+      "sentiment_score": 0.0,
+      "data_range_start": "2025-03-06",
+      "data_range_end": "2026-03-06",
+      "backtest_samples": [],
+      "backtest_chart": "/root/.ductor/workspace/output_to_user/backtest_chart_indo_ASII_20260307_105543.png"
+    }
+  ]
+}

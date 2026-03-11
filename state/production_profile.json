@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "updated_at": "2026-03-10T22:35:18.667180+00:00",
+  "scopes": {
+    "indo": {
+      "params": {
+        "sma_fast": 16,
+        "sma_slow": 23,
+        "rsi_buy": 24.0,
+        "rsi_sell": 55.0,
+        "sentiment_weight": 0.6000000000000001,
+        "adx_min": 10.0,
+        "atr_mult": 2.5,
+        "risk_pct": 0.01,
+        "vcp_mode": "FILTER",
+        "capital": 100000.0
+      },
+      "baseline_metrics": {
+        "win_rate": 1.0,
+        "fail_rate": 0.0,
+        "directional_hit_rate": 0.5571,
+        "risk_cap_compliance_rate": 1.0,
+        "risk_cap_consistent": true,
+        "avg_r_multiple_proxy": -0.0493
+      },
+      "locked_at": "2026-03-10T22:35:18.663962+00:00",
+      "source": "champion_promote"
+    },
+    "us": {
+      "params": {
+        "sma_fast": 8,
+        "sma_slow": 70,
+        "rsi_buy": 24.0,
+        "rsi_sell": 55.0,
+        "sentiment_weight": 0.6000000000000001,
+        "adx_min": 14.0,
+        "atr_mult": 2.5,
+        "risk_pct": 0.01,
+        "vcp_mode": "FILTER",
+        "capital": 100000.0
+      },
+      "baseline_metrics": {
+        "win_rate": 1.0,
+        "fail_rate": 0.0,
+        "directional_hit_rate": 0.5686,
+        "risk_cap_compliance_rate": 1.0,
+        "risk_cap_consistent": true,
+        "avg_r_multiple_proxy": 0.1557
+      },
+      "locked_at": "2026-03-08T05:21:09.045022+00:00",
+      "source": "champion_promote"
+    },
+    "kripto": {
+      "params": {
+        "sma_fast": 10,
+        "sma_slow": 90,
+        "rsi_buy": 20.0,
+        "rsi_sell": 55.0,
+        "sentiment_weight": 0.2,
+        "adx_min": 18.0,
+        "atr_mult": 1.5,
+        "risk_pct": 0.01,
+        "vcp_mode": "FILTER",
+        "capital": 100000.0
+      },
+      "baseline_metrics": {
+        "win_rate": 0.8,
+        "fail_rate": 0.2,
+        "directional_hit_rate": 0.6125,
+        "risk_cap_compliance_rate": 1.0,
+        "risk_cap_consistent": true,
+        "avg_r_multiple_proxy": 0.4931
+      },
+      "locked_at": "2026-03-07T12:35:05.420567+00:00",
+      "source": "manual_production_lock"
+    }
+  }
+}

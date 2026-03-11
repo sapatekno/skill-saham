@@ -1,0 +1,197 @@
+{
+  "scope": "kripto",
+  "run_at": "2026-03-07T10:56:00.256294+00:00",
+  "sample_symbols": [
+    "DOTUSDT",
+    "DOGEUSDT",
+    "LINKUSDT",
+    "ETHUSDT",
+    "BNBUSDT"
+  ],
+  "scope_points_delta": -5,
+  "score_before": 9,
+  "score_after": 4,
+  "run_at_wib": "2026-03-07 17:56:00 WIB",
+  "params_before_scope": {
+    "sma_fast": 8,
+    "sma_slow": 78,
+    "rsi_buy": 37.0,
+    "rsi_sell": 55.0,
+    "sentiment_weight": 1.2
+  },
+  "params_after": {
+    "sma_fast": 8,
+    "sma_slow": 78,
+    "rsi_buy": 37.0,
+    "rsi_sell": 55.0,
+    "sentiment_weight": 1.2
+  },
+  "objective_mode": "WIN_RATE_FIRST",
+  "pass_count": 0,
+  "fail_count": 5,
+  "symbol_pass_rate": 0.0,
+  "symbol_fail_rate": 1.0,
+  "directional_hit_rate": 0.0,
+  "results": [
+    {
+      "symbol": "DOTUSDT",
+      "status": "FAIL",
+      "reason": "INSUFFICIENT_NEWS_SOURCES",
+      "news_sources_ok": [
+        "google_news",
+        "coindesk"
+      ],
+      "news_sources_failed": {
+        "bing_news": "empty",
+        "gdelt": "HTTP Error 429: Too Many Requests",
+        "yahoo_rss": "empty"
+      },
+      "sentiment_score": 0.0417,
+      "data_range_start": "2025-03-23",
+      "data_range_end": "2026-03-07",
+      "price_sources_ok": [
+        "coinbase",
+        "kraken",
+        "cryptocompare",
+        "yahoo_chart"
+      ],
+      "price_sources_failed": {
+        "binance": "HTTP Error 403: Forbidden"
+      }
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "status": "FAIL",
+      "accuracy": 0.0,
+      "tests": 0,
+      "win_objective": 0.0,
+      "params_before": {
+        "sma_fast": 8,
+        "sma_slow": 78,
+        "rsi_buy": 37.0,
+        "rsi_sell": 55.0,
+        "sentiment_weight": 1.2
+      },
+      "params_after": {
+        "sma_fast": 8,
+        "sma_slow": 78,
+        "rsi_buy": 37.0,
+        "rsi_sell": 55.0,
+        "sentiment_weight": 1.2
+      },
+      "price_sources_ok": [
+        "coinbase",
+        "kraken",
+        "cryptocompare",
+        "yahoo_chart"
+      ],
+      "news_sources_ok": [
+        "google_news",
+        "gdelt",
+        "coindesk"
+      ],
+      "news_sources_failed": {
+        "bing_news": "empty",
+        "yahoo_rss": "empty"
+      },
+      "sentiment_score": 0.1389,
+      "data_range_start": "2025-03-23",
+      "data_range_end": "2026-03-07",
+      "backtest_samples": [],
+      "backtest_chart": "/root/.ductor/workspace/output_to_user/backtest_chart_kripto_DOGEUSDT_20260307_105527.png"
+    },
+    {
+      "symbol": "LINKUSDT",
+      "status": "FAIL",
+      "reason": "INSUFFICIENT_NEWS_SOURCES",
+      "news_sources_ok": [
+        "google_news",
+        "coindesk"
+      ],
+      "news_sources_failed": {
+        "bing_news": "empty",
+        "gdelt": "HTTP Error 429: Too Many Requests",
+        "yahoo_rss": "empty"
+      },
+      "sentiment_score": 0.125,
+      "data_range_start": "2025-03-23",
+      "data_range_end": "2026-03-07",
+      "price_sources_ok": [
+        "coinbase",
+        "kraken",
+        "cryptocompare",
+        "yahoo_chart"
+      ],
+      "price_sources_failed": {
+        "binance": "HTTP Error 403: Forbidden"
+      }
+    },
+    {
+      "symbol": "ETHUSDT",
+      "status": "FAIL",
+      "accuracy": 0.0,
+      "tests": 0,
+      "win_objective": 0.0,
+      "params_before": {
+        "sma_fast": 8,
+        "sma_slow": 78,
+        "rsi_buy": 37.0,
+        "rsi_sell": 55.0,
+        "sentiment_weight": 1.2
+      },
+      "params_after": {
+        "sma_fast": 8,
+        "sma_slow": 78,
+        "rsi_buy": 37.0,
+        "rsi_sell": 55.0,
+        "sentiment_weight": 1.2
+      },
+      "price_sources_ok": [
+        "coinbase",
+        "kraken",
+        "cryptocompare",
+        "yahoo_chart"
+      ],
+      "news_sources_ok": [
+        "google_news",
+        "bing_news",
+        "coindesk"
+      ],
+      "news_sources_failed": {
+        "gdelt": "HTTP Error 429: Too Many Requests",
+        "yahoo_rss": "empty"
+      },
+      "sentiment_score": 0.0,
+      "data_range_start": "2025-03-23",
+      "data_range_end": "2026-03-07",
+      "backtest_samples": [],
+      "backtest_chart": "/root/.ductor/workspace/output_to_user/backtest_chart_kripto_ETHUSDT_20260307_105547.png"
+    },
+    {
+      "symbol": "BNBUSDT",
+      "status": "FAIL",
+      "reason": "INSUFFICIENT_NEWS_SOURCES",
+      "news_sources_ok": [
+        "google_news",
+        "coindesk"
+      ],
+      "news_sources_failed": {
+        "bing_news": "empty",
+        "gdelt": "HTTP Error 429: Too Many Requests",
+        "yahoo_rss": "empty"
+      },
+      "sentiment_score": 0.0417,
+      "data_range_start": "2025-10-22",
+      "data_range_end": "2026-03-07",
+      "price_sources_ok": [
+        "coinbase",
+        "kraken",
+        "cryptocompare",
+        "yahoo_chart"
+      ],
+      "price_sources_failed": {
+        "binance": "HTTP Error 403: Forbidden"
+      }
+    }
+  ]
+}

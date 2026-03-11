@@ -1,0 +1,275 @@
+{
+  "scope": "indo",
+  "run_at": "2026-03-07T10:56:55.917684+00:00",
+  "sample_symbols": [
+    "BBCA",
+    "TLKM",
+    "ICBP",
+    "UNVR",
+    "BMRI"
+  ],
+  "scope_points_delta": -3,
+  "score_before": -8,
+  "score_after": -11,
+  "run_at_wib": "2026-03-07 17:56:55 WIB",
+  "params_before_scope": {
+    "sma_fast": 14,
+    "sma_slow": 30,
+    "rsi_buy": 41.0,
+    "rsi_sell": 55.0,
+    "sentiment_weight": 0.8
+  },
+  "params_after": {
+    "sma_fast": 12,
+    "sma_slow": 26,
+    "rsi_buy": 39.0,
+    "rsi_sell": 55.0,
+    "sentiment_weight": 0.6000000000000001,
+    "adx_min": 14.0,
+    "atr_mult": 1.5,
+    "risk_pct": 0.01,
+    "vcp_mode": "FILTER"
+  },
+  "objective_mode": "WIN_RATE_FIRST",
+  "pass_count": 1,
+  "fail_count": 4,
+  "symbol_pass_rate": 0.2,
+  "symbol_fail_rate": 0.8,
+  "directional_hit_rate": 0.6087,
+  "results": [
+    {
+      "symbol": "BBCA",
+      "status": "PASS",
+      "accuracy": 0.6087,
+      "tests": 23,
+      "win_objective": 0.9565,
+      "params_before": {
+        "sma_fast": 14,
+        "sma_slow": 30,
+        "rsi_buy": 41.0,
+        "rsi_sell": 55.0,
+        "sentiment_weight": 0.8
+      },
+      "params_after": {
+        "sma_fast": 12,
+        "sma_slow": 26,
+        "rsi_buy": 39.0,
+        "rsi_sell": 55.0,
+        "sentiment_weight": 0.6000000000000001,
+        "adx_min": 14.0,
+        "atr_mult": 1.5,
+        "risk_pct": 0.01,
+        "vcp_mode": "FILTER"
+      },
+      "price_sources_ok": [
+        "yahoo_chart",
+        "yahoo_chart_alt",
+        "yahoo_spark"
+      ],
+      "news_sources_ok": [
+        "google_news",
+        "bing_news",
+        "yahoo_rss"
+      ],
+      "news_sources_failed": {
+        "gdelt": "HTTP Error 429: Too Many Requests"
+      },
+      "sentiment_score": 0.0,
+      "data_range_start": "2025-03-06",
+      "data_range_end": "2026-03-06",
+      "backtest_samples": [
+        {
+          "index": 120,
+          "price_now": 7925.0,
+          "predicted_price_3w": 7687.25,
+          "actual_price_3w": 7575.0,
+          "predicted_direction": "down",
+          "actual_direction": "down",
+          "is_correct": true
+        },
+        {
+          "index": 123,
+          "price_now": 7800.0,
+          "predicted_price_3w": 7566.0,
+          "actual_price_3w": 7400.0,
+          "predicted_direction": "down",
+          "actual_direction": "down",
+          "is_correct": true
+        },
+        {
+          "index": 126,
+          "price_now": 7775.0,
+          "predicted_price_3w": 7541.75,
+          "actual_price_3w": 7250.0,
+          "predicted_direction": "down",
+          "actual_direction": "down",
+          "is_correct": true
+        },
+        {
+          "index": 129,
+          "price_now": 7775.0,
+          "predicted_price_3w": 7541.75,
+          "actual_price_3w": 7875.0,
+          "predicted_direction": "down",
+          "actual_direction": "up",
+          "is_correct": false
+        },
+        {
+          "index": 132,
+          "price_now": 7500.0,
+          "predicted_price_3w": 7275.0,
+          "actual_price_3w": 8325.0,
+          "predicted_direction": "down",
+          "actual_direction": "up",
+          "is_correct": false
+        },
+        {
+          "index": 135,
+          "price_now": 7575.0,
+          "predicted_price_3w": 7347.75,
+          "actual_price_3w": 8275.0,
+          "predicted_direction": "down",
+          "actual_direction": "up",
+          "is_correct": false
+        },
+        {
+          "index": 141,
+          "price_now": 7250.0,
+          "predicted_price_3w": 7032.5,
+          "actual_price_3w": 8700.0,
+          "predicted_direction": "down",
+          "actual_direction": "up",
+          "is_correct": false
+        },
+        {
+          "index": 150,
+          "price_now": 8275.0,
+          "predicted_price_3w": 8523.25,
+          "actual_price_3w": 8400.0,
+          "predicted_direction": "up",
+          "actual_direction": "up",
+          "is_correct": true
+        },
+        {
+          "index": 153,
+          "price_now": 8525.0,
+          "predicted_price_3w": 8780.75,
+          "actual_price_3w": 8400.0,
+          "predicted_direction": "up",
+          "actual_direction": "down",
+          "is_correct": false
+        },
+        {
+          "index": 156,
+          "price_now": 8700.0,
+          "predicted_price_3w": 8961.0,
+          "actual_price_3w": 8425.0,
+          "predicted_direction": "up",
+          "actual_direction": "down",
+          "is_correct": false
+        }
+      ],
+      "backtest_chart": "/root/.ductor/workspace/output_to_user/backtest_chart_indo_BBCA_20260307_105624.png"
+    },
+    {
+      "symbol": "TLKM",
+      "status": "FAIL",
+      "reason": "INSUFFICIENT_NEWS_SOURCES",
+      "news_sources_ok": [
+        "google_news",
+        "bing_news"
+      ],
+      "news_sources_failed": {
+        "gdelt": "empty",
+        "yahoo_rss": "empty"
+      },
+      "sentiment_score": 0.0,
+      "data_range_start": "2025-03-06",
+      "data_range_end": "2026-03-06",
+      "price_sources_ok": [
+        "yahoo_chart",
+        "yahoo_chart_alt",
+        "yahoo_spark"
+      ],
+      "price_sources_failed": {
+        "yahoo_quote": "HTTP Error 401: Unauthorized",
+        "stooq": "empty stooq"
+      }
+    },
+    {
+      "symbol": "ICBP",
+      "status": "FAIL",
+      "reason": "INSUFFICIENT_NEWS_SOURCES",
+      "news_sources_ok": [
+        "google_news",
+        "bing_news"
+      ],
+      "news_sources_failed": {
+        "gdelt": "empty",
+        "yahoo_rss": "empty"
+      },
+      "sentiment_score": -0.0625,
+      "data_range_start": "2025-03-06",
+      "data_range_end": "2026-03-06",
+      "price_sources_ok": [
+        "yahoo_chart",
+        "yahoo_chart_alt",
+        "yahoo_spark"
+      ],
+      "price_sources_failed": {
+        "yahoo_quote": "HTTP Error 401: Unauthorized",
+        "stooq": "empty stooq"
+      }
+    },
+    {
+      "symbol": "UNVR",
+      "status": "FAIL",
+      "reason": "INSUFFICIENT_NEWS_SOURCES",
+      "news_sources_ok": [
+        "google_news",
+        "bing_news"
+      ],
+      "news_sources_failed": {
+        "gdelt": "empty",
+        "yahoo_rss": "empty"
+      },
+      "sentiment_score": 0.0,
+      "data_range_start": "2025-03-06",
+      "data_range_end": "2026-03-06",
+      "price_sources_ok": [
+        "yahoo_chart",
+        "yahoo_chart_alt",
+        "yahoo_spark"
+      ],
+      "price_sources_failed": {
+        "yahoo_quote": "HTTP Error 401: Unauthorized",
+        "stooq": "empty stooq"
+      }
+    },
+    {
+      "symbol": "BMRI",
+      "status": "FAIL",
+      "reason": "INSUFFICIENT_NEWS_SOURCES",
+      "news_sources_ok": [
+        "google_news",
+        "bing_news"
+      ],
+      "news_sources_failed": {
+        "gdelt": "HTTP Error 429: Too Many Requests",
+        "yahoo_rss": "empty"
+      },
+      "sentiment_score": 0.0417,
+      "data_range_start": "2025-03-06",
+      "data_range_end": "2026-03-06",
+      "price_sources_ok": [
+        "yahoo_chart",
+        "yahoo_chart_alt",
+        "yahoo_spark"
+      ],
+      "price_sources_failed": {
+        "yahoo_quote": "HTTP Error 401: Unauthorized",
+        "stooq": "empty stooq"
+      }
+    }
+  ]
+}

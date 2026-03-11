@@ -6,19 +6,21 @@ description: Equity and crypto analysis workflow for Indonesian, US, and crypto 
 # skill-saham
 
 <instructions>
-Dependency wajib:
-- Skill ini harus dieksekusi setelah `skill-axiom` aktif sebagai proses awal utama.
 
 Gunakan skill ini WAJIB saat intent pengguna terkait saham/kripto: analisa ticker, prediksi harga, teknikal, sentimen berita, rekomendasi beli/jual/tunggu.
 
 ## Trigger Intent (Mandatory)
+
 Aktifkan jika prompt mengandung salah satu pola:
+
 - Kode saham/ticker (contoh: BBCA, TLKM, AAPL, TSLA, BTCUSDT, ETH)
 - Kata kunci: saham, stock, emiten, analisa teknikal, support, resistance, target harga, buy/sell, kripto, crypto
 - Permintaan prediksi horizon waktu (khusus skill ini: tepat 3 minggu ke depan)
 
 ## Scope Wajib
+
 Analisa harus memilih tepat satu scope:
+
 - `indo` untuk saham Indonesia
 - `us` untuk saham US
 - `kripto` untuk aset kripto
@@ -26,7 +28,9 @@ Analisa harus memilih tepat satu scope:
 Jika scope ambigu, lakukan klarifikasi singkat sebelum analisa.
 
 ## Tahap Awal Wajib (Candidate Finder)
+
 Sebelum analisa individual simbol, jalankan candidate finder untuk mendapatkan 5 kandidat terbaik saat ini:
+
 - `python3 skills/skill-saham/scripts/find_candidates.py --scope <indo|us|kripto> --top-k 5`
 - Pipeline candidate finder wajib:
   - hard gate data minimum (`>=3` sumber harga dan `>=3` sumber berita),
@@ -34,7 +38,9 @@ Sebelum analisa individual simbol, jalankan candidate finder untuk mendapatkan 5
   - diversification pass agar top-5 tidak terlalu terkonsentrasi tema/sektor (bila metadata tersedia).
 
 ## Kontrak Analisa
+
 Untuk setiap analisa simbol:
+
 1. Wajib ambil data harga multi-sumber minimal 3 sumber valid.
 2. Wajib ambil berita/sentimen multi-sumber minimal 3 sumber valid.
 3. Wajib lakukan analisa teknikal + ringkasan berita/sentimen.
@@ -52,10 +58,13 @@ Untuk setiap analisa simbol:
 6. Jangan gunakan data palsu. Jika data kurang dari minimum sumber, hasilkan hard-fail terstruktur.
 
 ## Output Wajib
+
 Tag wajib saat skill ini aktif:
+
 - Baris terpisah `💵 SAHAM` harus selalu ditampilkan pada output user-facing ketika `skill-saham` dipanggil.
 
 Output harus memuat:
+
 - Harga hari ini
 - Saran aksi (`beli`/`jual`/`tunggu`) dengan emoji status:
   - `🟢` untuk BUY/BELI
@@ -71,10 +80,12 @@ Output harus memuat:
 - Path chart PNG di `output_to_user/`
 
 ## Aturan Laporan Training (Permanen)
+
 - Semua laporan training/report (termasuk report harian jam 06:00) WAJIB menampilkan waktu dalam format WIB (`Asia/Jakarta`).
 - Semua hasil training/backtesting WAJIB menyertakan data range (`tanggal mulai` sampai `tanggal akhir`) minimal per scope, ideal per simbol.
 
 ## Objective Training (Permanen, Semua Scope)
+
 - Objective utama training/backtesting adalah `WIN_RATE_FIRST_RISK_CAPPED`:
   - prioritas 1: naikkan `symbol pass rate` (persentase simbol PASS),
   - prioritas 2: naikkan `directional hit rate` (akurasi arah prediksi),
@@ -100,13 +111,16 @@ Output harus memuat:
   - jika challenger ditolak, rollback ke champion params (production tetap lock).
 
 ## Hard Fail Conditions
+
 Hasil analisa HARUS gagal (`status=FAIL`) jika salah satu terjadi:
+
 - Sumber harga valid < 3
 - Sumber berita valid < 3
 - Data harga utama tidak cukup untuk indikator teknikal
 - Chart gagal dibuat
 
 Format fail wajib JSON terstruktur:
+
 ```json
 {
   "status": "FAIL",
@@ -124,14 +138,18 @@ Format fail wajib JSON terstruktur:
 ```
 
 ## Eksekusi Script
+
 Gunakan entrypoint ini:
+
 - `python3 skills/skill-saham/scripts/analyze_asset.py --scope <indo|us|kripto> --symbol <TICKER>`
 
 Training/backtesting:
+
 - `python3 skills/skill-saham/scripts/backtest_training.py --scope <indo|us|kripto>`
 - `python3 skills/skill-saham/scripts/generate_training_report.py --scope <indo|us|kripto>`
 
 ## Output Schema
+
 Gunakan template varian: `skills/skill-saham/templates/analysis_output_v1|v2|v3.md`.
 Jangan kirim analisa non-terstruktur.
 Tetap patuhi tag wajib `💵 SAHAM` pada output user-facing.

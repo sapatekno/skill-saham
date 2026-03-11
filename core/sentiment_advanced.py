@@ -6,7 +6,7 @@ from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 from typing import Dict, List, Tuple
 
-from common import Article
+from core.common import Article
 
 SOURCE_TIERS = {
     "wsj_markets": 1.0,

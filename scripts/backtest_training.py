@@ -4,16 +4,19 @@ from __future__ import annotations
 import argparse
 import json
 import random
+import sys
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Dict, List, Tuple
 from zoneinfo import ZoneInfo
 
-from common import OUTPUT_DIR, STATE_DIR, ensure_dirs, read_json, write_json
-from chart_png import render_chart
-from fetch_news import fetch_news
-from fetch_prices import fetch_prices
-from technical import RISK_CAP_MAX_PCT, compute_signal_and_components
+sys.path.append(str(Path(__file__).resolve().parent.parent))
+
+from core.common import OUTPUT_DIR, STATE_DIR, ensure_dirs, read_json, write_json
+from core.chart_png import render_chart
+from core.fetch_news import fetch_news
+from core.fetch_prices import fetch_prices
+from core.technical import RISK_CAP_MAX_PCT, compute_signal_and_components
 
 UNIVERSE = {
     "indo": ["BBCA", "BBRI", "TLKM", "ASII", "BMRI", "INDF"],

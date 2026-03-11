@@ -2,11 +2,14 @@
 from __future__ import annotations
 
 import json
+import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
+sys.path.append(str(Path(__file__).resolve().parent.parent))
+
 from backtest_training import PRODUCTION_PROFILE_PATH, _state_path
-from common import STATE_DIR, ensure_dirs, read_json, write_json
+from core.common import STATE_DIR, ensure_dirs, read_json, write_json
 
 SCOPES = ["indo", "us", "kripto"]
 

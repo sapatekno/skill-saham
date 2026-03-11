@@ -4,7 +4,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 from typing import Dict, List, Optional
 
-from common import Candle
+from core.common import Candle
 
 RISK_CAP_MAX_PCT = 0.02
 DEFAULT_CAPITAL = 100000.0

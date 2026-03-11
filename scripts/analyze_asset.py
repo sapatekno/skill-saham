@@ -3,15 +3,18 @@ from __future__ import annotations
 
 import argparse
 import json
+import sys
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Dict
 
-from chart_png import render_chart
-from common import OUTPUT_DIR, AnalysisError, action_emoji, bounded_confidence_pct, ensure_dirs, fail, get_report_variant, round2
-from fetch_news import fetch_news
-from fetch_prices import fetch_prices
-from technical import analyze_technical
+sys.path.append(str(Path(__file__).resolve().parent.parent))
+
+from core.chart_png import render_chart
+from core.common import OUTPUT_DIR, AnalysisError, action_emoji, bounded_confidence_pct, ensure_dirs, fail, get_report_variant, round2
+from core.fetch_news import fetch_news
+from core.fetch_prices import fetch_prices
+from core.technical import analyze_technical
 
 TEMPLATE_DIR = Path(__file__).resolve().parent.parent / "templates"
 

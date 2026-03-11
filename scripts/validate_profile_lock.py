@@ -2,11 +2,14 @@
 from __future__ import annotations
 
 import json
+import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
+sys.path.append(str(Path(__file__).resolve().parent.parent))
+
 from backtest_training import PRODUCTION_PROFILE_PATH, run_training
-from common import OUTPUT_DIR, read_json
+from core.common import OUTPUT_DIR, read_json
 
 
 def main() -> None:

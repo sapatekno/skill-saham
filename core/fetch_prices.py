@@ -5,8 +5,8 @@ from dataclasses import dataclass
 from datetime import datetime, timezone
 from typing import Dict, List, Optional, Tuple
 
-from common import Candle
-from http_utils import HttpError, get_json, get_text, parse_csv
+from core.common import Candle
+from core.http_utils import HttpError, get_json, get_text, parse_csv
 
 
 @dataclass

@@ -3,12 +3,15 @@ from __future__ import annotations
 
 import argparse
 import json
+import sys
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Dict, List
 from zoneinfo import ZoneInfo
 
-from common import OUTPUT_DIR, STATE_DIR, ensure_dirs, read_json, write_json
+sys.path.append(str(Path(__file__).resolve().parent.parent))
+
+from core.common import OUTPUT_DIR, STATE_DIR, ensure_dirs, read_json, write_json
 from backtest_training import RISK_CAP_MAX_PCT, run_training
 
 SCOPES = ["indo", "us", "kripto"]

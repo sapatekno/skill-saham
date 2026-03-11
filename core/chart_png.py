@@ -8,7 +8,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Dict, List, Optional, Tuple
 
-from common import Candle
+from core.common import Candle
 
 FONT_5X7: Dict[str, List[str]] = {
     "A": ["01110", "10001", "10001", "11111", "10001", "10001", "10001"],

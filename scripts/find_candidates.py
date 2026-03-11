@@ -3,16 +3,19 @@ from __future__ import annotations
 
 import argparse
 import json
+import sys
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Dict, List, Tuple
 from zoneinfo import ZoneInfo
 
+sys.path.append(str(Path(__file__).resolve().parent.parent))
+
 from backtest_training import PRODUCTION_PROFILE_PATH, UNIVERSE
-from common import OUTPUT_DIR, ensure_dirs, read_json
-from fetch_news import fetch_news
-from fetch_prices import fetch_prices
-from technical import compute_signal_and_components
+from core.common import OUTPUT_DIR, ensure_dirs, read_json
+from core.fetch_news import fetch_news
+from core.fetch_prices import fetch_prices
+from core.technical import compute_signal_and_components
 
 TEMPLATE_PATH = Path(__file__).resolve().parent.parent / "templates" / "candidate_list_output.md"
 

@@ -3,11 +3,14 @@ from __future__ import annotations
 
 import argparse
 import json
+import sys
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Dict, List
 
-from common import OUTPUT_DIR, STATE_DIR, action_emoji, bounded_confidence_pct, ensure_dirs, get_report_variant, read_json
+sys.path.append(str(Path(__file__).resolve().parent.parent))
+
+from core.common import OUTPUT_DIR, STATE_DIR, action_emoji, bounded_confidence_pct, ensure_dirs, get_report_variant, read_json
 
 TEMPLATE_DIR = Path(__file__).resolve().parent.parent / "templates"
 

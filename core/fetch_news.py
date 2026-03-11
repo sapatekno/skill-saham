@@ -7,9 +7,9 @@ import xml.etree.ElementTree as ET
 from dataclasses import dataclass
 from typing import Dict, List, Tuple
 
-from common import Article
-from http_utils import HttpError, get_json, get_text, q
-from sentiment_advanced import compute_advanced_sentiment
+from core.common import Article
+from core.http_utils import HttpError, get_json, get_text, q
+from core.sentiment_advanced import compute_advanced_sentiment
 
 POSITIVE_WORDS = {
     "surge",
